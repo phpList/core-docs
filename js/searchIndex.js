@@ -22496,6 +22496,16 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Composer-ModuleFinderTest.html#method_testCreateBundleConfigurationYamlReturnsYamlForBundles"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Composer\\ModuleFinderTest\u003A\u003AtestFindRoutesKeepsRoutesWithTheSameNameFromDifferentModules\u0028\u0029",
+            "name": "testFindRoutesKeepsRoutesWithTheSameNameFromDifferentModules",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Composer-ModuleFinderTest.html#method_testFindRoutesKeepsRoutesWithTheSameNameFromDifferentModules"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Composer\\ModuleFinderTest\u003A\u003AtestFindRoutesReturnsRoutesInPackageOrderSoThatEarlierPackagesWin\u0028\u0029",
+            "name": "testFindRoutesReturnsRoutesInPackageOrderSoThatEarlierPackagesWin",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Composer-ModuleFinderTest.html#method_testFindRoutesReturnsRoutesInPackageOrderSoThatEarlierPackagesWin"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Composer\\ModuleFinderTest\u003A\u003AYAML_COMMENT",
             "name": "YAML_COMMENT",
             "summary": "",
@@ -24060,6 +24070,11 @@ Search.appendIndex(
             "name": "testListExcludesDotAndDotDotEntries",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Common-Service-DirectoryListingServiceTest.html#method_testListExcludesDotAndDotDotEntries"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Common\\Service\\DirectoryListingServiceTest\u003A\u003AtestListExcludesHiddenFilesAndDirectories\u0028\u0029",
+            "name": "testListExcludesHiddenFilesAndDirectories",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Common-Service-DirectoryListingServiceTest.html#method_testListExcludesHiddenFilesAndDirectories"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Common\\Service\\DirectoryListingServiceTest\u003A\u003AtestListThrowsRuntimeExceptionWhenDirectoryCannotBeRead\u0028\u0029",
             "name": "testListThrowsRuntimeExceptionWhenDirectoryCannotBeRead",
