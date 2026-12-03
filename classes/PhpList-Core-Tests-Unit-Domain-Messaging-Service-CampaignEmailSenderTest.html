@@ -271,13 +271,13 @@
 </dt>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendMarksExcludedWhenBuilderReturnsNullAndSubscriberBlacklisted">testSendMarksExcludedWhenBuilderReturnsNullAndSubscriberBlacklisted()</a>
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendKeepsTheRecipientSentWhenOnlyTheStatisticsCounterFails">testSendKeepsTheRecipientSentWhenOnlyTheStatisticsCounterFails()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendMarksNotSentAndLogsOnGenericFailureWithoutRethrowing">testSendMarksNotSentAndLogsOnGenericFailureWithoutRethrowing()</a>
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendMarksExcludedWhenBuilderReturnsNullAndSubscriberBlacklisted">testSendMarksExcludedWhenBuilderReturnsNullAndSubscriberBlacklisted()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
@@ -290,6 +290,12 @@
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendMarksSentAndIncrementsCountsOnSuccess">testSendMarksSentAndIncrementsCountsOnSuccess()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendResetsToTodoLogsAndReportsFailureOnGenericFailureWithoutRethrowing">testSendResetsToTodoLogsAndReportsFailureOnGenericFailureWithoutRethrowing()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
@@ -939,7 +945,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php"><a href="files/tests-unit-domain-messaging-service-campaignemailsendertest.html"><abbr title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php">CampaignEmailSenderTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">193</span>
+    <span class="phpdocumentor-element-found-in__line">209</span>
 
     </aside>
 
@@ -947,6 +953,40 @@
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">testHandleInvalidEmailMarksStatusUnconfirmsAndRecordsHistory</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_testSendKeepsTheRecipientSentWhenOnlyTheStatisticsCounterFails">
+        testSendKeepsTheRecipientSentWhenOnlyTheStatisticsCounterFails()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendKeepsTheRecipientSentWhenOnlyTheStatisticsCounterFails" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php"><a href="files/tests-unit-domain-messaging-service-campaignemailsendertest.html"><abbr title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php">CampaignEmailSenderTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">109</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">testSendKeepsTheRecipientSentWhenOnlyTheStatisticsCounterFails</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -973,7 +1013,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php"><a href="files/tests-unit-domain-messaging-service-campaignemailsendertest.html"><abbr title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php">CampaignEmailSenderTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">109</span>
+    <span class="phpdocumentor-element-found-in__line">124</span>
 
     </aside>
 
@@ -981,40 +1021,6 @@
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">testSendMarksExcludedWhenBuilderReturnsNullAndSubscriberBlacklisted</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
-
-    <div class="phpdocumentor-label-line">
-        </div>
-    
-    
-    
-    
-
-        
-    
-    
-</article>
-                    <article
-        class="phpdocumentor-element
-            -method
-            -public
-                                                        "
->
-    <h4 class="phpdocumentor-element__name" id="method_testSendMarksNotSentAndLogsOnGenericFailureWithoutRethrowing">
-        testSendMarksNotSentAndLogsOnGenericFailureWithoutRethrowing()
-        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendMarksNotSentAndLogsOnGenericFailureWithoutRethrowing" class="headerlink"><i class="fas fa-link"></i></a>
-
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php"><a href="files/tests-unit-domain-messaging-service-campaignemailsendertest.html"><abbr title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php">CampaignEmailSenderTest.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">176</span>
-
-    </aside>
-
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-    <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">testSendMarksNotSentAndLogsOnGenericFailureWithoutRethrowing</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -1041,7 +1047,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php"><a href="files/tests-unit-domain-messaging-service-campaignemailsendertest.html"><abbr title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php">CampaignEmailSenderTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">120</span>
+    <span class="phpdocumentor-element-found-in__line">135</span>
 
     </aside>
 
@@ -1101,6 +1107,40 @@
             -public
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_testSendResetsToTodoLogsAndReportsFailureOnGenericFailureWithoutRethrowing">
+        testSendResetsToTodoLogsAndReportsFailureOnGenericFailureWithoutRethrowing()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendResetsToTodoLogsAndReportsFailureOnGenericFailureWithoutRethrowing" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php"><a href="files/tests-unit-domain-messaging-service-campaignemailsendertest.html"><abbr title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php">CampaignEmailSenderTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">191</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">testSendResetsToTodoLogsAndReportsFailureOnGenericFailureWithoutRethrowing</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_testSendSuspendsCampaignAndRethrowsOnSizeLimitExceeded">
         testSendSuspendsCampaignAndRethrowsOnSizeLimitExceeded()
         <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendSuspendsCampaignAndRethrowsOnSizeLimitExceeded" class="headerlink"><i class="fas fa-link"></i></a>
@@ -1109,7 +1149,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php"><a href="files/tests-unit-domain-messaging-service-campaignemailsendertest.html"><abbr title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php">CampaignEmailSenderTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">130</span>
+    <span class="phpdocumentor-element-found-in__line">145</span>
 
     </aside>
 
@@ -1143,7 +1183,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php"><a href="files/tests-unit-domain-messaging-service-campaignemailsendertest.html"><abbr title="tests/Unit/Domain/Messaging/Service/CampaignEmailSenderTest.php">CampaignEmailSenderTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">151</span>
+    <span class="phpdocumentor-element-found-in__line">166</span>
 
     </aside>
 
@@ -1242,10 +1282,11 @@
             <li>
                 <ul class="phpdocumentor-list -clean">
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testHandleInvalidEmailMarksStatusUnconfirmsAndRecordsHistory">testHandleInvalidEmailMarksStatusUnconfirmsAndRecordsHistory()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendKeepsTheRecipientSentWhenOnlyTheStatisticsCounterFails">testSendKeepsTheRecipientSentWhenOnlyTheStatisticsCounterFails()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendMarksExcludedWhenBuilderReturnsNullAndSubscriberBlacklisted">testSendMarksExcludedWhenBuilderReturnsNullAndSubscriberBlacklisted()</a></li>
-                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendMarksNotSentAndLogsOnGenericFailureWithoutRethrowing">testSendMarksNotSentAndLogsOnGenericFailureWithoutRethrowing()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendMarksNotSentWhenBuilderReturnsNullAndSubscriberNotBlacklisted">testSendMarksNotSentWhenBuilderReturnsNullAndSubscriberNotBlacklisted()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendMarksSentAndIncrementsCountsOnSuccess">testSendMarksSentAndIncrementsCountsOnSuccess()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendResetsToTodoLogsAndReportsFailureOnGenericFailureWithoutRethrowing">testSendResetsToTodoLogsAndReportsFailureOnGenericFailureWithoutRethrowing()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendSuspendsCampaignAndRethrowsOnSizeLimitExceeded">testSendSuspendsCampaignAndRethrowsOnSizeLimitExceeded()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendSuspendsCampaignNotifiesAdminsAndRethrowsOnAttachmentCopyFailure">testSendSuspendsCampaignNotifiesAdminsAndRethrowsOnAttachmentCopyFailure()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_setUp">setUp()</a></li>

@@ -12361,6 +12361,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignEmailSender.html#method_send"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignEmailSender\u003A\u003AincrementSentCounts\u0028\u0029",
+            "name": "incrementSentCounts",
+            "summary": "The\u0020mail\u0020has\u0020already\u0020gone\u0020out,\u0020so\u0020a\u0020failing\u0020statistics\u0020counter\u0020must\u0020not\u0020turn\u0020the\u0020recipient\u0020into\u0020a\u0020failure\n\u0028it\u0020would\u0020be\u0020sent\u0020again\u0020on\u0020the\u0020retry\u0029",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignEmailSender.html#method_incrementSentCounts"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignEmailSender\u003A\u003AhandleInvalidEmail\u0028\u0029",
             "name": "handleInvalidEmail",
             "summary": "",
@@ -28551,6 +28556,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendMarksSentAndIncrementsCountsOnSuccess"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignEmailSenderTest\u003A\u003AtestSendKeepsTheRecipientSentWhenOnlyTheStatisticsCounterFails\u0028\u0029",
+            "name": "testSendKeepsTheRecipientSentWhenOnlyTheStatisticsCounterFails",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendKeepsTheRecipientSentWhenOnlyTheStatisticsCounterFails"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignEmailSenderTest\u003A\u003AtestSendMarksExcludedWhenBuilderReturnsNullAndSubscriberBlacklisted\u0028\u0029",
             "name": "testSendMarksExcludedWhenBuilderReturnsNullAndSubscriberBlacklisted",
             "summary": "",
@@ -28571,10 +28581,10 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendSuspendsCampaignNotifiesAdminsAndRethrowsOnAttachmentCopyFailure"
         },                {
-            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignEmailSenderTest\u003A\u003AtestSendMarksNotSentAndLogsOnGenericFailureWithoutRethrowing\u0028\u0029",
-            "name": "testSendMarksNotSentAndLogsOnGenericFailureWithoutRethrowing",
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignEmailSenderTest\u003A\u003AtestSendResetsToTodoLogsAndReportsFailureOnGenericFailureWithoutRethrowing\u0028\u0029",
+            "name": "testSendResetsToTodoLogsAndReportsFailureOnGenericFailureWithoutRethrowing",
             "summary": "",
-            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendMarksNotSentAndLogsOnGenericFailureWithoutRethrowing"
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignEmailSenderTest.html#method_testSendResetsToTodoLogsAndReportsFailureOnGenericFailureWithoutRethrowing"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignEmailSenderTest\u003A\u003AtestHandleInvalidEmailMarksStatusUnconfirmsAndRecordsHistory\u0028\u0029",
             "name": "testHandleInvalidEmailMarksStatusUnconfirmsAndRecordsHistory",
@@ -28750,6 +28760,11 @@ Search.appendIndex(
             "name": "testRunLoadsRecipientsInBatchesAndSkipsSubscribersThatNoLongerExist",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#method_testRunLoadsRecipientsInBatchesAndSkipsSubscribersThatNoLongerExist"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003AtestRunReportsStoppedEarlyWhenASendFailedSoTheCampaignIsRequeued\u0028\u0029",
+            "name": "testRunReportsStoppedEarlyWhenASendFailedSoTheCampaignIsRequeued",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#method_testRunReportsStoppedEarlyWhenASendFailedSoTheCampaignIsRequeued"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003AtestRunStopsEarlyWhenTimeLimitReached\u0028\u0029",
             "name": "testRunStopsEarlyWhenTimeLimitReached",
