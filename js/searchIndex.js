@@ -12498,7 +12498,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003AsubscribersInBatches\u0028\u0029",
             "name": "subscribersInBatches",
-            "summary": "Loads\u0020the\u0020recipients\u0020a\u0020batch\u0020at\u0020a\u0020time.\u0020Yields\u0020each\u0020subscriber\u0020under\u0020its\u0020position\u0020in\u0020\u0024subscriberIds,\u0020so\u0020the\nprogress\u0020logged\u0020by\u0020the\u0020caller\u0020is\u0020unchanged\u003B\u0020ids\u0020that\u0020no\u0020longer\u0020resolve\u0020\u0028subscriber\u0020deleted\u0020meanwhile\u0029\u0020are\u0020skipped.",
+            "summary": "Loads\u0020the\u0020recipients\u0020a\u0020batch\u0020at\u0020a\u0020time.\u0020Yields\u0020each\u0020subscriber\u0020under\u0020its\u0020position\u0020in\u0020\u0024subscriberIds,\u0020so\u0020the\nprogress\u0020logged\u0020by\u0020the\u0020caller\u0020is\u0020unchanged\u003B\nids\u0020that\u0020no\u0020longer\u0020resolve\u0020\u0028subscriber\u0020deleted\u0020meanwhile\u0029\u0020are\u0020skipped",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_subscribersInBatches"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003ABATCH_SIZE",
