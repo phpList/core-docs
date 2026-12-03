@@ -12481,6 +12481,21 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_run"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003Arelease\u0028\u0029",
+            "name": "release",
+            "summary": "Stops\u0020the\u0020entity\u0020manager\u0020tracking\u0020a\u0020recipient\u0020once\u0020it\u0020has\u0020been\u0020handled.\u0020Otherwise\u0020every\u0020subscriber\u0020and\nUserMessage\u0020stays\u0020in\u0020the\u0020identity\u0020map\u0020and\u0020unit\u0020of\u0020work\u0020until\u0020the\u0020campaign\u0020finishes,\u0020so\u0020memory\u0020grows\nlinearly\u0020with\u0020the\u0020recipient\u0020count\u0020and\u0020a\u0020large\u0020campaign\u0020exhausts\u0020the\u0020PHP\u0020memory\u0020limit.",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_release"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003AsubscribersInBatches\u0028\u0029",
+            "name": "subscribersInBatches",
+            "summary": "Loads\u0020the\u0020recipients\u0020a\u0020batch\u0020at\u0020a\u0020time.\u0020Yields\u0020each\u0020subscriber\u0020under\u0020its\u0020position\u0020in\u0020\u0024subscriberIds,\u0020so\u0020the\nprogress\u0020logged\u0020by\u0020the\u0020caller\u0020is\u0020unchanged\u003B\u0020ids\u0020that\u0020no\u0020longer\u0020resolve\u0020\u0028subscriber\u0020deleted\u0020meanwhile\u0029\u0020are\u0020skipped.",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_subscribersInBatches"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003ABATCH_SIZE",
+            "name": "BATCH_SIZE",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#constant_BATCH_SIZE"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003A\u0024userMessageRepository",
             "name": "userMessageRepository",
             "summary": "",
@@ -12510,6 +12525,16 @@ Search.appendIndex(
             "name": "logger",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_logger"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003A\u0024entityManager",
+            "name": "entityManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_entityManager"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003A\u0024subscriberRepository",
+            "name": "subscriberRepository",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_subscriberRepository"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CliCampaignCreator",
             "name": "CliCampaignCreator",
@@ -18696,6 +18721,21 @@ Search.appendIndex(
             "summary": "Same\u0020as\u0020getSubscribersBySubscribedListId\u0028\u0029,\u0020but\u0020restricted\u0020to\u0020subscribers\u0020who\u0020are\nconfirmed\u0020and\u0020not\u0020disabled\u0020\u002D\u0020i.e.\u0020eligible\u0020to\u0020receive\u0020a\u0020campaign.\u0020Blacklisting\u0020is\nintentionally\u0020not\u0020filtered\u0020here\u0020since\u0020it\u0027s\u0020checked\u0020live\u0020against\u0020UserBlacklistRepository\nat\u0020send\u0020time\u0020instead\u0020of\u0020the\u0020\u0028potentially\u0020stale\u0029\u0020Subscriber\u003A\u003A\u0024blacklisted\u0020flag.",
             "url": "classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getSendableSubscribersBySubscribedListId"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Repository\\SubscriberRepository\u003A\u003AgetSendableSubscriberIdentitiesBySubscribedListId\u0028\u0029",
+            "name": "getSendableSubscriberIdentitiesBySubscribedListId",
+            "summary": "Id\u0020and\u0020email\u0020of\u0020the\u0020sendable\u0020subscribers\u0020of\u0020a\u0020list,\u0020as\u0020plain\u0020rows\u0020rather\u0020than\u0020entities,\u0020so\u0020that\u0020a\u0020large\ncampaign\u0020can\u0020resolve\u0020its\u0020recipients\u0020without\u0020hydrating\u0020every\u0020Subscriber\u0020at\u0020once.",
+            "url": "classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getSendableSubscriberIdentitiesBySubscribedListId"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Repository\\SubscriberRepository\u003A\u003AgetEmailsBySubscribedListIds\u0028\u0029",
+            "name": "getEmailsBySubscribedListIds",
+            "summary": "Emails\u0020of\u0020all\u0020subscribers\u0020on\u0020any\u0020of\u0020the\u0020given\u0020lists,\u0020regardless\u0020of\u0020confirmed\/disabled\u0020status.",
+            "url": "classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getEmailsBySubscribedListIds"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Repository\\SubscriberRepository\u003A\u003AfindByIds\u0028\u0029",
+            "name": "findByIds",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_findByIds"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Repository\\SubscriberRepository\u003A\u003AgetSubscribersBySubscribedListIds\u0028\u0029",
             "name": "getSubscribersBySubscribedListIds",
             "summary": "Returns\u0020all\u0020subscribers\u0020on\u0020any\u0020of\u0020the\u0020given\u0020lists,\u0020regardless\u0020of\u0020confirmed\/disabled\nstatus\u0020\u002D\u0020used\u0020to\u0020resolve\u0020campaign\u0020exclude\u002Dlists,\u0020where\u0020membership\u0020alone\u0020is\u0020enough\nto\u0020suppress\u0020a\u0020send.",
@@ -19665,6 +19705,11 @@ Search.appendIndex(
             "name": "getSubscribersForMessageOrLists",
             "summary": "Get\u0020subscribers\u0020for\u0020a\u0020message",
             "url": "classes/PhpList-Core-Domain-Subscription-Service-Provider-SubscriberProvider.html#method_getSubscribersForMessageOrLists"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Service\\Provider\\SubscriberProvider\u003A\u003AgetSubscriberIdsForMessageOrLists\u0028\u0029",
+            "name": "getSubscriberIdsForMessageOrLists",
+            "summary": "Same\u0020recipients\u0020and\u0020order\u0020as\u0020getSubscribersForMessageOrLists\u0028\u0029,\u0020but\u0020only\u0020their\u0020ids,\u0020resolved\u0020from\u0020plain\nrows.\u0020Callers\u0020hydrate\u0020the\u0020subscribers\u0020in\u0020small\u0020batches,\u0020so\u0020memory\u0020stays\u0020flat\u0020however\u0020large\u0020the\u0020campaign.",
+            "url": "classes/PhpList-Core-Domain-Subscription-Service-Provider-SubscriberProvider.html#method_getSubscriberIdsForMessageOrLists"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Service\\Provider\\SubscriberProvider\u003A\u003AgetSendableSubscribersForMessageOrLists\u0028\u0029",
             "name": "getSendableSubscribersForMessageOrLists",
@@ -28686,10 +28731,25 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#method_setUp"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003ArecipientIds\u0028\u0029",
+            "name": "recipientIds",
+            "summary": "Makes\u0020the\u0020repository\u0020resolve\u0020the\u0020given\u0020subscribers\u0020by\u0020id,\u0020as\u0020the\u0020loop\u0020does\u0020when\u0020it\u0020loads\u0020a\u0020batch.",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#method_recipientIds"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003AtestRunReturnsFalseAndSendsToEachEligibleSubscriber\u0028\u0029",
             "name": "testRunReturnsFalseAndSendsToEachEligibleSubscriber",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#method_testRunReturnsFalseAndSendsToEachEligibleSubscriber"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003AtestRunStopsTrackingEachRecipientOnceItHasBeenSent\u0028\u0029",
+            "name": "testRunStopsTrackingEachRecipientOnceItHasBeenSent",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#method_testRunStopsTrackingEachRecipientOnceItHasBeenSent"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003AtestRunLoadsRecipientsInBatchesAndSkipsSubscribersThatNoLongerExist\u0028\u0029",
+            "name": "testRunLoadsRecipientsInBatchesAndSkipsSubscribersThatNoLongerExist",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#method_testRunLoadsRecipientsInBatchesAndSkipsSubscribersThatNoLongerExist"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003AtestRunStopsEarlyWhenTimeLimitReached\u0028\u0029",
             "name": "testRunStopsEarlyWhenTimeLimitReached",
@@ -28740,6 +28800,16 @@ Search.appendIndex(
             "name": "emailSender",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#property_emailSender"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003A\u0024entityManager",
+            "name": "entityManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#property_entityManager"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003A\u0024subscriberRepository",
+            "name": "subscriberRepository",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#property_subscriberRepository"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003A\u0024loop",
             "name": "loop",
@@ -33045,6 +33115,16 @@ Search.appendIndex(
             "name": "testGetSubscribersForMessageExcludesSubscribersOnExcludeLists",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Service-Provider-SubscriberProviderTest.html#method_testGetSubscribersForMessageExcludesSubscribersOnExcludeLists"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\Provider\\SubscriberProviderTest\u003A\u003AtestGetSubscriberIdsForMessageOrListsDeduplicatesByEmailAndAppliesExcludeLists\u0028\u0029",
+            "name": "testGetSubscriberIdsForMessageOrListsDeduplicatesByEmailAndAppliesExcludeLists",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Service-Provider-SubscriberProviderTest.html#method_testGetSubscriberIdsForMessageOrListsDeduplicatesByEmailAndAppliesExcludeLists"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\Provider\\SubscriberProviderTest\u003A\u003AtestGetSubscriberIdsForMessageOrListsUsesTheCampaignListsWhenTheMessageHasNone\u0028\u0029",
+            "name": "testGetSubscriberIdsForMessageOrListsUsesTheCampaignListsWhenTheMessageHasNone",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Service-Provider-SubscriberProviderTest.html#method_testGetSubscriberIdsForMessageOrListsUsesTheCampaignListsWhenTheMessageHasNone"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\Provider\\SubscriberProviderTest\u003A\u003A\u0024subscriberRepository",
             "name": "subscriberRepository",

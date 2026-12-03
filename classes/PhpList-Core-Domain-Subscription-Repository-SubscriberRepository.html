@@ -232,6 +232,12 @@
 </dt>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_findByIds">findByIds()</a>
+    <span>
+                                &nbsp;: array&lt;int, <a href="classes/PhpList-Core-Domain-Subscription-Model-Subscriber.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Subscriber">Subscriber</abbr></a>&gt;    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_findOneByEmail">findOneByEmail()</a>
     <span>
                                 &nbsp;: <a href="classes/PhpList-Core-Domain-Subscription-Model-Subscriber.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Subscriber">Subscriber</abbr></a>|null    </span>
@@ -294,10 +300,25 @@
 <dd>Returns per-domain confirmed/unconfirmed/blacklisted subscriber counts, ordered by unconfirmed count.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getEmailsBySubscribedListIds">getEmailsBySubscribedListIds()</a>
+    <span>
+                                &nbsp;: array&lt;string|int, string&gt;    </span>
+</dt>
+<dd>Emails of all subscribers on any of the given lists, regardless of confirmed/disabled status.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getFilteredAfterId">getFilteredAfterId()</a>
     <span>
                                 &nbsp;: <a href="classes/PhpList-Core-Domain-Common-Model-PaginatedResult.html"><abbr title="\PhpList\Core\Domain\Common\Model\PaginatedResult">PaginatedResult</abbr></a>&lt;string|int, <a href="classes/PhpList-Core-Domain-Subscription-Model-Subscriber.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Subscriber">Subscriber</abbr></a>&gt;    </span>
 </dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getSendableSubscriberIdentitiesBySubscribedListId">getSendableSubscriberIdentitiesBySubscribedListId()</a>
+    <span>
+                                &nbsp;: array&lt;int, array{id: int, email: string}&gt;    </span>
+</dt>
+<dd>Id and email of the sendable subscribers of a list, as plain rows rather than entities, so that a large
+campaign can resolve its recipients without hydrating every Subscriber at once.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getSendableSubscribersBySubscribedListId">getSendableSubscribersBySubscribedListId()</a>
@@ -429,7 +450,7 @@ export writes, so a stale stored flag does not make the filter and the exported 
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">408</span>
+    <span class="phpdocumentor-element-found-in__line">472</span>
 
     </aside>
 
@@ -485,7 +506,7 @@ export writes, so a stale stored flag does not make the filter and the exported 
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">503</span>
+    <span class="phpdocumentor-element-found-in__line">567</span>
 
     </aside>
 
@@ -524,7 +545,7 @@ export writes, so a stale stored flag does not make the filter and the exported 
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">380</span>
+    <span class="phpdocumentor-element-found-in__line">444</span>
 
     </aside>
 
@@ -616,7 +637,7 @@ following the Law of Demeter.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">369</span>
+    <span class="phpdocumentor-element-found-in__line">433</span>
 
     </aside>
 
@@ -637,6 +658,58 @@ following the Law of Demeter.</p>
             <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
         <span class="phpdocumentor-signature__response_type">array&lt;string|int, <a href="classes/PhpList-Core-Domain-Subscription-Model-Subscriber.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Subscriber">Subscriber</abbr></a>&gt;</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_findByIds">
+        findByIds()
+        <a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_findByIds" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">152</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">findByIds</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">array&lt;string|int, int&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$ids</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, <a href="classes/PhpList-Core-Domain-Subscription-Model-Subscriber.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Subscriber">Subscriber</abbr></a>&gt;</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$ids</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, int&gt;</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;int, <a href="classes/PhpList-Core-Domain-Subscription-Model-Subscriber.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Subscriber">Subscriber</abbr></a>&gt;</span>
+                    &mdash;
+                <section class="phpdocumentor-description"><p>Subscribers keyed by id</p>
+</section>
+
             </section>
 
 </article>
@@ -884,7 +957,7 @@ following the Law of Demeter.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">263</span>
+    <span class="phpdocumentor-element-found-in__line">327</span>
 
     </aside>
 
@@ -932,7 +1005,7 @@ following the Law of Demeter.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">281</span>
+    <span class="phpdocumentor-element-found-in__line">345</span>
 
     </aside>
 
@@ -981,7 +1054,7 @@ following the Law of Demeter.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">421</span>
+    <span class="phpdocumentor-element-found-in__line">485</span>
 
     </aside>
 
@@ -1029,7 +1102,7 @@ following the Law of Demeter.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">391</span>
+    <span class="phpdocumentor-element-found-in__line">455</span>
 
     </aside>
 
@@ -1077,7 +1150,7 @@ following the Law of Demeter.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">463</span>
+    <span class="phpdocumentor-element-found-in__line">527</span>
 
     </aside>
 
@@ -1120,6 +1193,55 @@ following the Law of Demeter.</p>
             -public
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_getEmailsBySubscribedListIds">
+        getEmailsBySubscribedListIds()
+        <a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getEmailsBySubscribedListIds" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">130</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Emails of all subscribers on any of the given lists, regardless of confirmed/disabled status.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">getEmailsBySubscribedListIds</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">array&lt;string|int, int&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$listIds</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, string&gt;</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$listIds</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, int&gt;</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string|int, string&gt;</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_getFilteredAfterId">
         getFilteredAfterId()
         <a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getFilteredAfterId" class="headerlink"><i class="fas fa-link"></i></a>
@@ -1128,7 +1250,7 @@ following the Law of Demeter.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">131</span>
+    <span class="phpdocumentor-element-found-in__line">195</span>
 
     </aside>
 
@@ -1186,6 +1308,56 @@ following the Law of Demeter.</p>
             <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
         <span class="phpdocumentor-signature__response_type"><a href="classes/PhpList-Core-Domain-Common-Model-PaginatedResult.html"><abbr title="\PhpList\Core\Domain\Common\Model\PaginatedResult">PaginatedResult</abbr></a>&lt;string|int, <a href="classes/PhpList-Core-Domain-Subscription-Model-Subscriber.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Subscriber">Subscriber</abbr></a>&gt;</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_getSendableSubscriberIdentitiesBySubscribedListId">
+        getSendableSubscriberIdentitiesBySubscribedListId()
+        <a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getSendableSubscriberIdentitiesBySubscribedListId" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">108</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Id and email of the sendable subscribers of a list, as plain rows rather than entities, so that a large
+campaign can resolve its recipients without hydrating every Subscriber at once.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">getSendableSubscriberIdentitiesBySubscribedListId</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$listId</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;int, array{id: int, email: string}&gt;</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$listId</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;int, array{id: int, email: string}&gt;</span>
             </section>
 
 </article>
@@ -1303,7 +1475,7 @@ at send time instead of the (potentially stale) Subscriber::$blacklisted flag.</
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">110</span>
+    <span class="phpdocumentor-element-found-in__line">174</span>
 
     </aside>
 
@@ -1354,7 +1526,7 @@ to suppress a send.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">441</span>
+    <span class="phpdocumentor-element-found-in__line">505</span>
 
     </aside>
 
@@ -1412,7 +1584,7 @@ to suppress a send.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">487</span>
+    <span class="phpdocumentor-element-found-in__line">551</span>
 
     </aside>
 
@@ -1463,7 +1635,7 @@ to suppress a send.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">333</span>
+    <span class="phpdocumentor-element-found-in__line">397</span>
 
     </aside>
 
@@ -1507,7 +1679,7 @@ to suppress a send.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">319</span>
+    <span class="phpdocumentor-element-found-in__line">383</span>
 
     </aside>
 
@@ -1555,7 +1727,7 @@ to suppress a send.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">356</span>
+    <span class="phpdocumentor-element-found-in__line">420</span>
 
     </aside>
 
@@ -1599,7 +1771,7 @@ to suppress a send.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">344</span>
+    <span class="phpdocumentor-element-found-in__line">408</span>
 
     </aside>
 
@@ -1779,7 +1951,7 @@ following the Law of Demeter.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">303</span>
+    <span class="phpdocumentor-element-found-in__line">367</span>
 
     </aside>
 
@@ -1832,7 +2004,7 @@ export writes, so a stale stored flag does not make the filter and the exported 
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">220</span>
+    <span class="phpdocumentor-element-found-in__line">284</span>
 
     </aside>
 
@@ -1883,7 +2055,7 @@ export writes, so a stale stored flag does not make the filter and the exported 
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Repository/SubscriberRepository.php"><a href="files/src-domain-subscription-repository-subscriberrepository.html"><abbr title="src/Domain/Subscription/Repository/SubscriberRepository.php">SubscriberRepository.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">243</span>
+    <span class="phpdocumentor-element-found-in__line">307</span>
 
     </aside>
 
@@ -1947,6 +2119,7 @@ export writes, so a stale stored flag does not make the filter and the exported 
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_decrementBounceCount">decrementBounceCount()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Common-Repository-AbstractRepository.html#method_delete">delete()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_distinctUsersWithBouncesConfirmedNotBlacklisted">distinctUsersWithBouncesConfirmedNotBlacklisted()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_findByIds">findByIds()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_findOneByEmail">findOneByEmail()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_findOneByForeignKey">findOneByForeignKey()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_findOneByUniqueId">findOneByUniqueId()</a></li>
@@ -1957,7 +2130,9 @@ export writes, so a stale stored flag does not make the filter and the exported 
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getByEmails">getByEmails()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getDataById">getDataById()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getDomainConfirmationStatistics">getDomainConfirmationStatistics()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getEmailsBySubscribedListIds">getEmailsBySubscribedListIds()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getFilteredAfterId">getFilteredAfterId()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getSendableSubscriberIdentitiesBySubscribedListId">getSendableSubscriberIdentitiesBySubscribedListId()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getSendableSubscribersBySubscribedListId">getSendableSubscribersBySubscribedListId()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getSubscribersBySubscribedListId">getSubscribersBySubscribedListId()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html#method_getSubscribersBySubscribedListIds">getSubscribersBySubscribedListIds()</a></li>

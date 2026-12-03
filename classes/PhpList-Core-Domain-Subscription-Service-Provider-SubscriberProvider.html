@@ -200,6 +200,14 @@ before any list-based exclusion is applied. Used to determine which excluded sub
 are actually campaign recipients, so exclusion records aren&#039;t created for non-recipients.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Domain-Subscription-Service-Provider-SubscriberProvider.html#method_getSubscriberIdsForMessageOrLists">getSubscriberIdsForMessageOrLists()</a>
+    <span>
+                                &nbsp;: array&lt;string|int, int&gt;    </span>
+</dt>
+<dd>Same recipients and order as getSubscribersForMessageOrLists(), but only their ids, resolved from plain
+rows. Callers hydrate the subscribers in small batches, so memory stays flat however large the campaign.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/PhpList-Core-Domain-Subscription-Service-Provider-SubscriberProvider.html#method_getSubscribersForMessageOrLists">getSubscribersForMessageOrLists()</a>
     <span>
                                 &nbsp;: array&lt;string|int, <a href="classes/PhpList-Core-Domain-Subscription-Model-Subscriber.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Subscriber">Subscriber</abbr></a>&gt;    </span>
@@ -372,7 +380,7 @@ are actually campaign recipients, so exclusion records aren&#039;t created for n
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/Provider/SubscriberProvider.php"><a href="files/src-domain-subscription-service-provider-subscriberprovider.html"><abbr title="src/Domain/Subscription/Service/Provider/SubscriberProvider.php">SubscriberProvider.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">108</span>
+    <span class="phpdocumentor-element-found-in__line">148</span>
 
     </aside>
 
@@ -422,7 +430,7 @@ status - membership alone is enough to suppress a send.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/Provider/SubscriberProvider.php"><a href="files/src-domain-subscription-service-provider-subscriberprovider.html"><abbr title="src/Domain/Subscription/Service/Provider/SubscriberProvider.php">SubscriberProvider.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">61</span>
+    <span class="phpdocumentor-element-found-in__line">101</span>
 
     </aside>
 
@@ -467,6 +475,70 @@ are actually campaign recipients, so exclusion records aren&#039;t created for n
                 <section class="phpdocumentor-description"><p>Subscribers keyed by email</p>
 </section>
 
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_getSubscriberIdsForMessageOrLists">
+        getSubscriberIdsForMessageOrLists()
+        <a href="classes/PhpList-Core-Domain-Subscription-Service-Provider-SubscriberProvider.html#method_getSubscriberIdsForMessageOrLists" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/Provider/SubscriberProvider.php"><a href="files/src-domain-subscription-service-provider-subscriberprovider.html"><abbr title="src/Domain/Subscription/Service/Provider/SubscriberProvider.php">SubscriberProvider.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">61</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Same recipients and order as getSubscribersForMessageOrLists(), but only their ids, resolved from plain
+rows. Callers hydrate the subscribers in small batches, so memory stays flat however large the campaign.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">getSubscriberIdsForMessageOrLists</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Message-CampaignProcessor-CampaignProcessorMessageInterface.html"><abbr title="\PhpList\Core\Domain\Messaging\Message\CampaignProcessor\CampaignProcessorMessageInterface">CampaignProcessorMessageInterface</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$data</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Model-Message.html"><abbr title="\PhpList\Core\Domain\Messaging\Model\Message">Message</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$campaign</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">array&lt;string|int, int&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$excludeListIds</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">[]</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, int&gt;</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$data</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Message-CampaignProcessor-CampaignProcessorMessageInterface.html"><abbr title="\PhpList\Core\Domain\Messaging\Message\CampaignProcessor\CampaignProcessorMessageInterface">CampaignProcessorMessageInterface</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$campaign</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Model-Message.html"><abbr title="\PhpList\Core\Domain\Messaging\Model\Message">Message</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$excludeListIds</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, int&gt;</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">[]</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string|int, int&gt;</span>
             </section>
 
 </article>
@@ -554,7 +626,7 @@ regardless of their confirmed/disabled status.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/Provider/SubscriberProvider.php"><a href="files/src-domain-subscription-service-provider-subscriberprovider.html"><abbr title="src/Domain/Subscription/Service/Provider/SubscriberProvider.php">SubscriberProvider.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">80</span>
+    <span class="phpdocumentor-element-found-in__line">120</span>
 
     </aside>
 
@@ -632,6 +704,7 @@ regardless of their confirmed/disabled status.</p>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-Provider-SubscriberProvider.html#method___construct">__construct()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-Provider-SubscriberProvider.html#method_getExcludedSubscribers">getExcludedSubscribers()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-Provider-SubscriberProvider.html#method_getSendableSubscribersForMessageOrLists">getSendableSubscribersForMessageOrLists()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-Provider-SubscriberProvider.html#method_getSubscriberIdsForMessageOrLists">getSubscriberIdsForMessageOrLists()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-Provider-SubscriberProvider.html#method_getSubscribersForMessageOrLists">getSubscribersForMessageOrLists()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-Provider-SubscriberProvider.html#method_getSendableSubscribersByListMembership">getSendableSubscribersByListMembership()</a></li>
                                     </ul>

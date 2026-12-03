@@ -124,7 +124,7 @@
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">20</span>
+    <span class="phpdocumentor-element-found-in__line">24</span>
 
     </aside>
 
@@ -149,6 +149,19 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
 
 
 
+<h4 id="toc-constants">
+    Constants
+    <a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#toc-constants" class="headerlink"><i class="fas fa-link"></i></a>
+
+</h4>
+<dl class="phpdocumentor-table-of-contents">
+            <dt class="phpdocumentor-table-of-contents__entry -constant -private">
+    <a class="" href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#constant_BATCH_SIZE">BATCH_SIZE</a>
+    <span>
+        &nbsp;: mixed&nbsp;= 200                            </span>
+</dt>
+
+    </dl>
 
 
 <h4 id="toc-properties">
@@ -176,9 +189,21 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
 </dt>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
+    <a class="" href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_entityManager">$entityManager</a>
+    <span>
+                        &nbsp;: <abbr title="\Doctrine\ORM\EntityManagerInterface">EntityManagerInterface</abbr>            </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -private">
     <a class="" href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_logger">$logger</a>
     <span>
                         &nbsp;: <abbr title="\Psr\Log\LoggerInterface">LoggerInterface</abbr>            </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -private">
+    <a class="" href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_subscriberRepository">$subscriberRepository</a>
+    <span>
+                        &nbsp;: <a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html"><abbr title="\PhpList\Core\Domain\Subscription\Repository\SubscriberRepository">SubscriberRepository</abbr></a>            </span>
 </dt>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
@@ -213,11 +238,65 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
                                 &nbsp;: bool    </span>
 </dt>
 
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_release">release()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+<dd>Stops the entity manager tracking a recipient once it has been handled. Otherwise every subscriber and
+UserMessage stays in the identity map and unit of work until the campaign finishes, so memory grows
+linearly with the recipient count and a large campaign exhausts the PHP memory limit.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_subscribersInBatches">subscribersInBatches()</a>
+    <span>
+                                &nbsp;: <abbr title="\Generator">Generator</abbr>&lt;int, <a href="classes/PhpList-Core-Domain-Subscription-Model-Subscriber.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Subscriber">Subscriber</abbr></a>&gt;    </span>
+</dt>
+<dd>Loads the recipients a batch at a time. Yields each subscriber under its position in $subscriberIds, so the
+progress logged by the caller is unchanged; ids that no longer resolve (subscriber deleted meanwhile) are skipped.</dd>
+
     </dl>
 
 
 
         
+    <section class="phpdocumentor-constants">
+        <h3 class="phpdocumentor-elements__header" id="constants">
+            Constants
+            <a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#constants" class="headerlink"><i class="fas fa-link"></i></a>
+
+        </h3>
+                    <article class="phpdocumentor-element -constant -private ">
+    <h4 class="phpdocumentor-element__name" id="constant_BATCH_SIZE">
+        BATCH_SIZE
+        <a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#constant_BATCH_SIZE" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">26</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-signature phpdocumentor-code ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+        <span class="phpdocumentor-signature__type">mixed</span>
+    <span class="phpdocumentor-signature__name">BATCH_SIZE</span>
+    = <span class="phpdocumentor-signature__default-value">200</span>
+</code>
+
+
+    
+    
+    
+
+        
+    </article>
+            </section>
 
         
     <section class="phpdocumentor-properties">
@@ -243,7 +322,7 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">26</span>
+    <span class="phpdocumentor-element-found-in__line">32</span>
 
     </aside>
 
@@ -280,7 +359,7 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">25</span>
+    <span class="phpdocumentor-element-found-in__line">31</span>
 
     </aside>
 
@@ -317,7 +396,7 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">27</span>
+    <span class="phpdocumentor-element-found-in__line">33</span>
 
     </aside>
 
@@ -327,6 +406,43 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
         <span class="phpdocumentor-signature__visibility">private</span>
             <span class="phpdocumentor-signature__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignEmailSender.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\CampaignEmailSender">CampaignEmailSender</abbr></a></span>
     <span class="phpdocumentor-signature__name">$emailSender</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                -read-only                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_entityManager">
+        $entityManager
+        <a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_entityManager" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                        <small class="phpdocumentor-element__modifier">read-only</small>                    </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">35</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type"><abbr title="\Doctrine\ORM\EntityManagerInterface">EntityManagerInterface</abbr></span>
+    <span class="phpdocumentor-signature__name">$entityManager</span>
     </code>
 
     
@@ -354,7 +470,7 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">28</span>
+    <span class="phpdocumentor-element-found-in__line">34</span>
 
     </aside>
 
@@ -364,6 +480,43 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
         <span class="phpdocumentor-signature__visibility">private</span>
             <span class="phpdocumentor-signature__type"><abbr title="\Psr\Log\LoggerInterface">LoggerInterface</abbr></span>
     <span class="phpdocumentor-signature__name">$logger</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                -read-only                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_subscriberRepository">
+        $subscriberRepository
+        <a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_subscriberRepository" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                        <small class="phpdocumentor-element__modifier">read-only</small>                    </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">36</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type"><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html"><abbr title="\PhpList\Core\Domain\Subscription\Repository\SubscriberRepository">SubscriberRepository</abbr></a></span>
+    <span class="phpdocumentor-signature__name">$subscriberRepository</span>
     </code>
 
     
@@ -391,7 +544,7 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">24</span>
+    <span class="phpdocumentor-element-found-in__line">30</span>
 
     </aside>
 
@@ -428,7 +581,7 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">23</span>
+    <span class="phpdocumentor-element-found-in__line">29</span>
 
     </aside>
 
@@ -470,14 +623,14 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">22</span>
+    <span class="phpdocumentor-element-found-in__line">28</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Repository-UserMessageRepository.html"><abbr title="\PhpList\Core\Domain\Messaging\Repository\UserMessageRepository">UserMessageRepository</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$userMessageRepository</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-MaxProcessTimeLimiter.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\MaxProcessTimeLimiter">MaxProcessTimeLimiter</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$timeLimiter</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-DomainRateLimiter.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\DomainRateLimiter">DomainRateLimiter</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$domainRateLimiter</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><abbr title="\Psr\SimpleCache\CacheInterface">CacheInterface</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$cache</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignEmailSender.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\CampaignEmailSender">CampaignEmailSender</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$emailSender</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><abbr title="\Psr\Log\LoggerInterface">LoggerInterface</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$logger</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Repository-UserMessageRepository.html"><abbr title="\PhpList\Core\Domain\Messaging\Repository\UserMessageRepository">UserMessageRepository</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$userMessageRepository</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-MaxProcessTimeLimiter.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\MaxProcessTimeLimiter">MaxProcessTimeLimiter</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$timeLimiter</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-DomainRateLimiter.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\DomainRateLimiter">DomainRateLimiter</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$domainRateLimiter</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><abbr title="\Psr\SimpleCache\CacheInterface">CacheInterface</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$cache</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignEmailSender.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\CampaignEmailSender">CampaignEmailSender</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$emailSender</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><abbr title="\Psr\Log\LoggerInterface">LoggerInterface</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$logger</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><abbr title="\Doctrine\ORM\EntityManagerInterface">EntityManagerInterface</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$entityManager</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html"><abbr title="\PhpList\Core\Domain\Subscription\Repository\SubscriberRepository">SubscriberRepository</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$subscriberRepository</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -527,6 +680,20 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$entityManager</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><abbr title="\Doctrine\ORM\EntityManagerInterface">EntityManagerInterface</abbr></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$subscriberRepository</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html"><abbr title="\PhpList\Core\Domain\Subscription\Repository\SubscriberRepository">SubscriberRepository</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
             </dl>
 
     
@@ -549,14 +716,14 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">36</span>
+    <span class="phpdocumentor-element-found-in__line">45</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">run</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Model-Message.html"><abbr title="\PhpList\Core\Domain\Messaging\Model\Message">Message</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$campaign</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">array&lt;string|int, mixed&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$subscribers</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$cacheKey</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+                    <span class="phpdocumentor-signature__name">run</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Model-Message.html"><abbr title="\PhpList\Core\Domain\Messaging\Model\Message">Message</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$campaign</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">array&lt;string|int, int&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$subscriberIds</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$cacheKey</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -572,11 +739,13 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-argument-list__argument__name">$subscribers</span>
-                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, mixed&gt;</span>
+                <span class="phpdocumentor-argument-list__argument__name">$subscriberIds</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, int&gt;</span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
-                
+                    <section class="phpdocumentor-description"><p>recipients, hydrated in batches so memory does not grow with the campaign size</p>
+</section>
+
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-argument-list__argument__name">$cacheKey</span>
@@ -611,9 +780,106 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
         <span class="phpdocumentor-signature__response_type">bool</span>
                     &mdash;
-                <section class="phpdocumentor-description"><p>whether processing stopped before exhausting $subscribers (time limit or domain throttle hit)</p>
+                <section class="phpdocumentor-description"><p>whether processing stopped before exhausting the recipients (time limit or domain throttle hit)</p>
 </section>
 
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_release">
+        release()
+        <a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_release" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">148</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Stops the entity manager tracking a recipient once it has been handled. Otherwise every subscriber and
+UserMessage stays in the identity map and unit of work until the campaign finishes, so memory grows
+linearly with the recipient count and a large campaign exhausts the PHP memory limit.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">release</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">object&nbsp;</span><span class="phpdocumentor-signature__argument__variadic-operator">...</span><span class="phpdocumentor-signature__argument__name">$entities</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$entities</span>
+                : <span class="phpdocumentor-argument-list__argument__type">object</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_subscribersInBatches">
+        subscribersInBatches()
+        <a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_subscribersInBatches" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/CampaignSendingLoop.php"><a href="files/src-domain-messaging-service-campaignsendingloop.html"><abbr title="src/Domain/Messaging/Service/CampaignSendingLoop.php">CampaignSendingLoop.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">162</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Loads the recipients a batch at a time. Yields each subscriber under its position in $subscriberIds, so the
+progress logged by the caller is unchanged; ids that no longer resolve (subscriber deleted meanwhile) are skipped.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">subscribersInBatches</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">array&lt;string|int, int&gt;&nbsp;</span><span class="phpdocumentor-signature__argument__name">$subscriberIds</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><abbr title="\Generator">Generator</abbr>&lt;int, <a href="classes/PhpList-Core-Domain-Subscription-Model-Subscriber.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Subscriber">Subscriber</abbr></a>&gt;</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$subscriberIds</span>
+                : <span class="phpdocumentor-argument-list__argument__type">array&lt;string|int, int&gt;</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><abbr title="\Generator">Generator</abbr>&lt;int, <a href="classes/PhpList-Core-Domain-Subscription-Model-Subscriber.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Subscriber">Subscriber</abbr></a>&gt;</span>
             </section>
 
 </article>
@@ -631,10 +897,17 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
             <li class="phpdocumentor-on-this-page-section__title">Table Of Contents</li>
             <li>
                 <ul class="phpdocumentor-list -clean">
+                                        <li><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#toc-constants">Constants</a></li>
                                                             <li><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#toc-properties">Properties</a></li>
                                                             <li><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#toc-methods">Methods</a></li>
                                     </ul>
             </li>
+                            <li class="phpdocumentor-on-this-page-section__title">Constants</li>
+                <li>
+                    <ul class="phpdocumentor-list -clean">
+                                                    <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#constant_BATCH_SIZE">BATCH_SIZE</a></li>
+                                            </ul>
+                </li>
             
                             <li class="phpdocumentor-on-this-page-section__title">Properties</li>
                 <li>
@@ -642,7 +915,9 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_cache">$cache</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_domainRateLimiter">$domainRateLimiter</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_emailSender">$emailSender</a></li>
+                                                    <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_entityManager">$entityManager</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_logger">$logger</a></li>
+                                                    <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_subscriberRepository">$subscriberRepository</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_timeLimiter">$timeLimiter</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_userMessageRepository">$userMessageRepository</a></li>
                                             </ul>
@@ -653,6 +928,8 @@ and delegates the actual per-subscriber send to CampaignEmailSender.</p>
                 <ul class="phpdocumentor-list -clean">
                                             <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method___construct">__construct()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_run">run()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_release">release()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_subscribersInBatches">subscribersInBatches()</a></li>
                                     </ul>
             </li>
                     </ul>
