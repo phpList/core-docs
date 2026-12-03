@@ -12486,6 +12486,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_run"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003AprocessSubscriber\u0028\u0029",
+            "name": "processSubscriber",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_processSubscriber"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003Arelease\u0028\u0029",
             "name": "release",
             "summary": "Stops\u0020the\u0020entity\u0020manager\u0020tracking\u0020a\u0020recipient\u0020once\u0020it\u0020has\u0020been\u0020handled.\u0020Otherwise\u0020every\u0020subscriber\u0020and\nUserMessage\u0020stays\u0020in\u0020the\u0020identity\u0020map\u0020and\u0020unit\u0020of\u0020work\u0020until\u0020the\u0020campaign\u0020finishes,\u0020so\u0020memory\u0020grows\nlinearly\u0020with\u0020the\u0020recipient\u0020count\u0020and\u0020a\u0020large\u0020campaign\u0020exhausts\u0020the\u0020PHP\u0020memory\u0020limit.",
@@ -12500,6 +12505,31 @@ Search.appendIndex(
             "name": "BATCH_SIZE",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#constant_BATCH_SIZE"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003ASENT",
+            "name": "SENT",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#constant_SENT"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003ASKIPPED",
+            "name": "SKIPPED",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#constant_SKIPPED"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003ATHROTTLED",
+            "name": "THROTTLED",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#constant_THROTTLED"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003AINVALID",
+            "name": "INVALID",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#constant_INVALID"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003AFAILED",
+            "name": "FAILED",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#constant_FAILED"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003A\u0024userMessageRepository",
             "name": "userMessageRepository",
