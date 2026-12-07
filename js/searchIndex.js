@@ -27376,6 +27376,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Message-SubscriberConfirmationMessageTest.html#method_testLocaleDefaultsToNullAndCanBeSet"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Message\\SubscriberConfirmationMessageTest\u003A\u003AtestPayloadQueuedBeforeLocaleWasAddedStillDeserializes\u0028\u0029",
+            "name": "testPayloadQueuedBeforeLocaleWasAddedStillDeserializes",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Message-SubscriberConfirmationMessageTest.html#method_testPayloadQueuedBeforeLocaleWasAddedStillDeserializes"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\MessageHandler\\CampaignProcessorMessageHandlerTest",
             "name": "CampaignProcessorMessageHandlerTest",
             "summary": "",
