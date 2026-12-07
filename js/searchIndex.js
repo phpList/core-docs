@@ -1543,7 +1543,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Analytics\\Repository\\LinkTrackMlRepository\u003A\u003AincrementTotal\u0028\u0029",
             "name": "incrementTotal",
-            "summary": "Counts\u0020one\u0020more\u0020email\u0020of\u0020the\u0020campaign\u0020that\u0020contains\u0020the\u0020link.",
+            "summary": "Counts\u0020\u0024by\u0020more\u0020emails\u0020of\u0020the\u0020campaign\u0020that\u0020contain\u0020the\u0020link.",
             "url": "classes/PhpList-Core-Domain-Analytics-Repository-LinkTrackMlRepository.html#method_incrementTotal"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Analytics\\Repository\\LinkTrackMlRepository\u003A\u003ArecordClick\u0028\u0029",
@@ -2016,6 +2016,26 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Analytics-Service-LinkTrackService.html#method___construct"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Analytics\\Service\\LinkTrackService\u003A\u003AbeginBuffering\u0028\u0029",
+            "name": "beginBuffering",
+            "summary": "Collects\u0020the\u0020per\u002Dlink\u0020sent\u0020counters\u0020in\u0020memory\u0020instead\u0020of\u0020writing\u0020them\u0020for\u0020every\u0020email\u003A\u0020a\u0020campaign\u0020email\u0020with\nmany\u0020links\u0020otherwise\u0020costs\u0020one\u0020UPDATE\u0020per\u0020link,\u0020per\u0020recipient.\u0020phplist3\u0020caches\u0020them\u0020the\u0020same\u0020way\u0020and\u0020flushes\nthem\u0020once\u0020the\u0020run\u0020is\u0020over.\u0020Call\u0020flushBufferedTotals\u0028\u0029\u0020regularly\u0020and\u0020endBuffering\u0028\u0029\u0020when\u0020the\u0020run\u0020finishes.",
+            "url": "classes/PhpList-Core-Domain-Analytics-Service-LinkTrackService.html#method_beginBuffering"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Analytics\\Service\\LinkTrackService\u003A\u003AflushBufferedTotals\u0028\u0029",
+            "name": "flushBufferedTotals",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Analytics-Service-LinkTrackService.html#method_flushBufferedTotals"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Analytics\\Service\\LinkTrackService\u003A\u003AendBuffering\u0028\u0029",
+            "name": "endBuffering",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Analytics-Service-LinkTrackService.html#method_endBuffering"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Analytics\\Service\\LinkTrackService\u003A\u003AcountSentEmail\u0028\u0029",
+            "name": "countSentEmail",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Analytics-Service-LinkTrackService.html#method_countSentEmail"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Analytics\\Service\\LinkTrackService\u003A\u003AgetUrlById\u0028\u0029",
             "name": "getUrlById",
             "summary": "",
@@ -2060,6 +2080,11 @@ Search.appendIndex(
             "name": "forwards",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Analytics-Service-LinkTrackService.html#property_forwards"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Analytics\\Service\\LinkTrackService\u003A\u003A\u0024pendingTotals",
+            "name": "pendingTotals",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Analytics-Service-LinkTrackService.html#property_pendingTotals"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Analytics\\Service\\LinkTrackService\u003A\u003A\u0024linkTrackRepository",
             "name": "linkTrackRepository",
@@ -12486,6 +12511,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_run"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003AsendToRecipients\u0028\u0029",
+            "name": "sendToRecipients",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#method_sendToRecipients"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003AprocessSubscriber\u0028\u0029",
             "name": "processSubscriber",
             "summary": "",
@@ -12570,6 +12600,11 @@ Search.appendIndex(
             "name": "subscriberRepository",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_subscriberRepository"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CampaignSendingLoop\u003A\u003A\u0024linkTrackService",
+            "name": "linkTrackService",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-CampaignSendingLoop.html#property_linkTrackService"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\CliCampaignCreator",
             "name": "CliCampaignCreator",
@@ -15361,6 +15396,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-TemplateImageEmbedder.html#method_getTemplateImage"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\TemplateImageEmbedder\u003A\u003Areset\u0028\u0029",
+            "name": "reset",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-TemplateImageEmbedder.html#method_reset"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\TemplateImageEmbedder\u003A\u003A\u0024embedExternalImages",
             "name": "embedExternalImages",
             "summary": "",
@@ -15385,6 +15425,11 @@ Search.appendIndex(
             "name": "attachment",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-TemplateImageEmbedder.html#property_attachment"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\TemplateImageEmbedder\u003A\u003A\u0024templateImages",
+            "name": "templateImages",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-TemplateImageEmbedder.html#property_templateImages"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\TemplateImageEmbedder\u003A\u003A\u0024configProvider",
             "name": "configProvider",
@@ -21191,6 +21236,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Integration-Domain-Analytics-Repository-LinkTrackClickRepositoriesTest.html#method_testIncrementTotalCreatesAndIncrementsTheRow"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Integration\\Domain\\Analytics\\Repository\\LinkTrackClickRepositoriesTest\u003A\u003AtestIncrementTotalByAddsTheGivenCountToANewAndAnExistingRow\u0028\u0029",
+            "name": "testIncrementTotalByAddsTheGivenCountToANewAndAnExistingRow",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Integration-Domain-Analytics-Repository-LinkTrackClickRepositoriesTest.html#method_testIncrementTotalByAddsTheGivenCountToANewAndAnExistingRow"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Integration\\Domain\\Analytics\\Repository\\LinkTrackClickRepositoriesTest\u003A\u003AtestRecordClickOnMlKeepsTheFirstClickAndSplitsHtmlAndText\u0028\u0029",
             "name": "testRecordClickOnMlKeepsTheFirstClickAndSplitsHtmlAndText",
             "summary": "",
@@ -23565,6 +23615,16 @@ Search.appendIndex(
             "name": "testTotalIsIncrementedOncePerDistinctLinkOfTheEmail",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Analytics-Service-LinkTrackServiceTest.html#method_testTotalIsIncrementedOncePerDistinctLinkOfTheEmail"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Analytics\\Service\\LinkTrackServiceTest\u003A\u003AtestBufferedTotalsAreWrittenOnceWithTheirCountWhenFlushed\u0028\u0029",
+            "name": "testBufferedTotalsAreWrittenOnceWithTheirCountWhenFlushed",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Analytics-Service-LinkTrackServiceTest.html#method_testBufferedTotalsAreWrittenOnceWithTheirCountWhenFlushed"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Analytics\\Service\\LinkTrackServiceTest\u003A\u003AtestEndBufferingFlushesAndReturnsToImmediateCounting\u0028\u0029",
+            "name": "testEndBufferingFlushesAndReturnsToImmediateCounting",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Analytics-Service-LinkTrackServiceTest.html#method_testEndBufferingFlushesAndReturnsToImmediateCounting"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Analytics\\Service\\LinkTrackServiceTest\u003A\u003AtestAnalyticsParametersAreAddedStraightToTheLinksWithoutClickTracking\u0028\u0029",
             "name": "testAnalyticsParametersAreAddedStraightToTheLinksWithoutClickTracking",
@@ -28796,6 +28856,16 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#method_testRunReportsStoppedEarlyWhenASendFailedSoTheCampaignIsRequeued"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003AtestRunBuffersLinkTrackingTotalsAndFlushesThemOncePerBatchAndAtTheEnd\u0028\u0029",
+            "name": "testRunBuffersLinkTrackingTotalsAndFlushesThemOncePerBatchAndAtTheEnd",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#method_testRunBuffersLinkTrackingTotalsAndFlushesThemOncePerBatchAndAtTheEnd"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003AtestRunEndsTheBufferingEvenWhenTheRunFails\u0028\u0029",
+            "name": "testRunEndsTheBufferingEvenWhenTheRunFails",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#method_testRunEndsTheBufferingEvenWhenTheRunFails"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003AtestRunStopsEarlyWhenTimeLimitReached\u0028\u0029",
             "name": "testRunStopsEarlyWhenTimeLimitReached",
             "summary": "",
@@ -28855,6 +28925,11 @@ Search.appendIndex(
             "name": "subscriberRepository",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#property_subscriberRepository"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003A\u0024linkTrackService",
+            "name": "linkTrackService",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-CampaignSendingLoopTest.html#property_linkTrackService"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\CampaignSendingLoopTest\u003A\u003A\u0024loop",
             "name": "loop",
@@ -31400,6 +31475,11 @@ Search.appendIndex(
             "name": "testNoOpWhenFlagsOffAndNoTemplateMatch",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-TemplateImageEmbedderTest.html#method_testNoOpWhenFlagsOffAndNoTemplateMatch"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\TemplateImageEmbedderTest\u003A\u003AtestTemplateImageLookupsAreRememberedUntilReset\u0028\u0029",
+            "name": "testTemplateImageLookupsAreRememberedUntilReset",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-TemplateImageEmbedderTest.html#method_testTemplateImageLookupsAreRememberedUntilReset"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\TemplateImageEmbedderTest\u003A\u003AtestUnknownExtensionIsIgnored\u0028\u0029",
             "name": "testUnknownExtensionIsIgnored",
