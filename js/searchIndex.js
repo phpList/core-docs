@@ -15056,6 +15056,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-Processor-MboxBounceProcessor.html#property_translator"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\Processor\\MboxBounceProcessor\u003A\u003A\u0024defaultMailbox",
+            "name": "defaultMailbox",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-Processor-MboxBounceProcessor.html#property_defaultMailbox"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\Processor\\PopBounceProcessor",
             "name": "PopBounceProcessor",
             "summary": "",
@@ -31235,6 +31240,11 @@ Search.appendIndex(
             "name": "testProcessSuccess",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Processor-MboxBounceProcessorTest.html#method_testProcessSuccess"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Processor\\MboxBounceProcessorTest\u003A\u003AtestProcessFallsBackToConfiguredMailbox\u0028\u0029",
+            "name": "testProcessFallsBackToConfiguredMailbox",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Processor-MboxBounceProcessorTest.html#method_testProcessFallsBackToConfiguredMailbox"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Processor\\MboxBounceProcessorTest\u003A\u003A\u0024service",
             "name": "service",
