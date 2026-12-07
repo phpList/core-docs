@@ -1543,7 +1543,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Analytics\\Repository\\LinkTrackMlRepository\u003A\u003AincrementTotal\u0028\u0029",
             "name": "incrementTotal",
-            "summary": "Counts\u0020\u0024by\u0020more\u0020emails\u0020of\u0020the\u0020campaign\u0020that\u0020contain\u0020the\u0020link.",
+            "summary": "Counts\u0020\u0024byCount\u0020more\u0020emails\u0020of\u0020the\u0020campaign\u0020that\u0020contain\u0020the\u0020link.",
             "url": "classes/PhpList-Core-Domain-Analytics-Repository-LinkTrackMlRepository.html#method_incrementTotal"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Analytics\\Repository\\LinkTrackMlRepository\u003A\u003ArecordClick\u0028\u0029",
@@ -3320,6 +3320,11 @@ Search.appendIndex(
             "name": "lockFactory",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Common-Schedule-PhpListSchedule.html#property_lockFactory"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Common\\Schedule\\PhpListSchedule\u003A\u003A\u0024stateCache",
+            "name": "stateCache",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Common-Schedule-PhpListSchedule.html#property_stateCache"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Common\\Schedule\\PhpListSchedule\u003A\u003A\u0024queueInterval",
             "name": "queueInterval",
@@ -5253,7 +5258,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Configuration\\Service\\Provider\\ConfigProvider\u003A\u003AcacheKey\u0028\u0029",
             "name": "cacheKey",
-            "summary": "PSR\u002D6\/PSR\u002D16\u0020reserve\u0020the\u0020characters\u0020\u007B\u007D\u0028\u0029\/\\\u0040\u003A\u0020in\u0020cache\u0020keys,\u0020but\u0020config\u0020keys\u0020may\u0020contain\u0020them\n\u0028e.g.\u0020\u0022subscribemessage\u003A1\u0022\u0029,\u0020so\u0020they\u0020are\u0020replaced.",
+            "summary": "PSR\u002D6\/PSR\u002D16\u0020reserve\u0020the\u0020characters\u0020\u007B\u007D\u0028\u0029\/\\\u0040\u003A\u0020in\u0020cache\u0020keys,\u0020but\u0020config\u0020keys\u0020may\u0020contain\u0020them\n\u0028e.g.\u0020\u0022subscribemessage\u003A1\u0022\u0029.\u0020Such\u0020keys\u0020are\u0020hashed\u0020under\u0020a\u0020distinct\u0020prefix\u0020so\u0020they\u0020never\u0020collide\nwith\u0020another\u0020config\u0020key\u0020\u0028e.g.\u0020\u0022subscribemessage.1\u0022\u0029.",
             "url": "classes/PhpList-Core-Domain-Configuration-Service-Provider-ConfigProvider.html#method_cacheKey"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Configuration\\Service\\Provider\\ConfigProvider\u003A\u003AgetValueWithNamespace\u0028\u0029",
@@ -7180,6 +7185,11 @@ Search.appendIndex(
             "name": "dispatchAll",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Command-SendCampaignsCommand.html#method_dispatchAll"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Command\\SendCampaignsCommand\u003A\u003AreachedExpectedOutcome\u0028\u0029",
+            "name": "reachedExpectedOutcome",
+            "summary": "The\u0020handler\u0020returns\u0020normally\u0020when\u0020it\u0020suspends\u0020a\u0020campaign\u0020\u0028precache\u0020failure\u0029,\u0020so\u0020the\u0020status\u0020decides\u003A\nSent\u0020is\u0020done\u0020and\u0020Submitted\u0020means\u0020it\u0020was\u0020requeued\u0020for\u0020a\u0020later\u0020run\u003B\u0020anything\u0020else\u0020is\u0020a\u0020failure.",
+            "url": "classes/PhpList-Core-Domain-Messaging-Command-SendCampaignsCommand.html#method_reachedExpectedOutcome"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Command\\SendCampaignsCommand\u003A\u003A\u0024messageRepository",
             "name": "messageRepository",
@@ -16426,6 +16436,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Subscription-Command-ImportSubscribersCommand.html#method_execute"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Command\\ImportSubscribersCommand\u003A\u003AparseListIds\u0028\u0029",
+            "name": "parseListIds",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Subscription-Command-ImportSubscribersCommand.html#method_parseListIds"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Command\\ImportSubscribersCommand\u003A\u003AresolveAdmin\u0028\u0029",
             "name": "resolveAdmin",
             "summary": "",
@@ -16470,6 +16485,11 @@ Search.appendIndex(
             "name": "tldListService",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Subscription-Command-UpdateTldsCommand.html#property_tldListService"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Command\\UpdateTldsCommand\u003A\u003A\u0024entityManager",
+            "name": "entityManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Subscription-Command-UpdateTldsCommand.html#property_entityManager"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Command\\UpdateTldsCommand\u003A\u003A\u0024translator",
             "name": "translator",
@@ -18996,10 +19016,25 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Subscription-Service-ArrayToDtoMapper.html#constant_FK_HEADER"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Service\\ArrayToDtoMapper\u003A\u003AHTML_EMAIL_HEADER",
+            "name": "HTML_EMAIL_HEADER",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Subscription-Service-ArrayToDtoMapper.html#constant_HTML_EMAIL_HEADER"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Service\\ArrayToDtoMapper\u003A\u003AEXTRA_DATA_HEADER",
+            "name": "EXTRA_DATA_HEADER",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Subscription-Service-ArrayToDtoMapper.html#constant_EXTRA_DATA_HEADER"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Service\\ArrayToDtoMapper\u003A\u003AKNOWN_HEADERS",
             "name": "KNOWN_HEADERS",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Subscription-Service-ArrayToDtoMapper.html#constant_KNOWN_HEADERS"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Service\\ArrayToDtoMapper\u003A\u003ALEGACY_HEADERS",
+            "name": "LEGACY_HEADERS",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Subscription-Service-ArrayToDtoMapper.html#constant_LEGACY_HEADERS"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Service\\CsvToDtoImporter",
             "name": "CsvToDtoImporter",
@@ -20346,10 +20381,15 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method___construct"
         },                {
-            "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Service\\TldListService\u003A\u003Arefresh\u0028\u0029",
-            "name": "refresh",
-            "summary": "Downloads\u0020the\u0020list\u0020unless\u0020it\u0020was\u0020refreshed\u0020in\u0020the\u0020last\u002030\u0020days\u0020\u0028or\u0020\u0024force\u0020is\u0020set\u0029.",
-            "url": "classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_refresh"
+            "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Service\\TldListService\u003A\u003AstartRefresh\u0028\u0029",
+            "name": "startRefresh",
+            "summary": "Step\u00201\u0020of\u0020a\u0020refresh.\u0020Returns\u0020a\u0020\u0022skipped\u0022\u0020result\u0020when\u0020the\u0020list\u0020was\u0020refreshed\u0020in\u0020the\u0020last\u002030\u0020days\u0020\u0028unless\n\u0024force\u0020is\u0020set\u0029.\u0020Otherwise,\u0020records\u0020the\u0020attempt\u0020time\u0020and\u0020returns\u0020null\u003B\u0020time\u0020is\u0020meant\u0020to\u0020be\u0020stored\u0020before\ndownloading,\u0020so\u0020a\u0020failing\u0020download\u0020is\u0020not\u0020retried\u0020on\u0020every\u0020call.",
+            "url": "classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_startRefresh"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Service\\TldListService\u003A\u003AfinishRefresh\u0028\u0029",
+            "name": "finishRefresh",
+            "summary": "Step\u00202\u0020of\u0020a\u0020refresh\u003A\u0020downloads\u0020and\u0020stores\u0020the\u0020list\u0020\u0028not\u0020flushed,\u0020see\u0020startRefresh\u0028\u0029\u0029.",
+            "url": "classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_finishRefresh"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Service\\TldListService\u003A\u003AgetTlds\u0028\u0029",
             "name": "getTlds",
@@ -20420,11 +20460,6 @@ Search.appendIndex(
             "name": "configRepository",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#property_configRepository"
-        },                {
-            "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Service\\TldListService\u003A\u003A\u0024entityManager",
-            "name": "entityManager",
-            "summary": "",
-            "url": "classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#property_entityManager"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Subscription\\Service\\TldListService\u003A\u003A\u0024logger",
             "name": "logger",
@@ -24166,6 +24201,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Common-Schedule-PhpListScheduleTest.html#method_testEmptyIntervalDisablesEntry"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Common\\Schedule\\PhpListScheduleTest\u003A\u003AtestDailyAndMonthlyEntriesRunAfterWorkerRestart\u0028\u0029",
+            "name": "testDailyAndMonthlyEntriesRunAfterWorkerRestart",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Common-Schedule-PhpListScheduleTest.html#method_testDailyAndMonthlyEntriesRunAfterWorkerRestart"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Common\\Service\\DirectoryListingServiceTest",
             "name": "DirectoryListingServiceTest",
             "summary": "",
@@ -25595,6 +25635,11 @@ Search.appendIndex(
             "name": "testGetValueReplacesWebsiteAndDomainPlaceholders",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Configuration-Service-Provider-ConfigProviderTest.html#method_testGetValueReplacesWebsiteAndDomainPlaceholders"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Configuration\\Service\\Provider\\ConfigProviderTest\u003A\u003AtestCacheKeysDoNotCollideForKeysDifferingInReservedCharacters\u0028\u0029",
+            "name": "testCacheKeysDoNotCollideForKeysDifferingInReservedCharacters",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Configuration-Service-Provider-ConfigProviderTest.html#method_testCacheKeysDoNotCollideForKeysDifferingInReservedCharacters"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Configuration\\Service\\Provider\\ConfigProviderTest\u003A\u003A\u0024repo",
             "name": "repo",
@@ -27116,6 +27161,16 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-SendCampaignsCommandTest.html#method_testDispatchFailureContinuesAndReturnsFailure"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\SendCampaignsCommandTest\u003A\u003AtestSuspendedCampaignCountsAsFailure\u0028\u0029",
+            "name": "testSuspendedCampaignCountsAsFailure",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-SendCampaignsCommandTest.html#method_testSuspendedCampaignCountsAsFailure"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\SendCampaignsCommandTest\u003A\u003AtestRequeuedCampaignIsANormalDeferral\u0028\u0029",
+            "name": "testRequeuedCampaignIsANormalDeferral",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-SendCampaignsCommandTest.html#method_testRequeuedCampaignIsANormalDeferral"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\SendCampaignsCommandTest\u003A\u003A\u0024messageRepository",
             "name": "messageRepository",
             "summary": "",
@@ -27135,6 +27190,11 @@ Search.appendIndex(
             "name": "configProvider",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-SendCampaignsCommandTest.html#property_configProvider"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\SendCampaignsCommandTest\u003A\u003A\u0024campaigns",
+            "name": "campaigns",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-SendCampaignsCommandTest.html#property_campaigns"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\SendCampaignsCommandTest\u003A\u003A\u0024tester",
             "name": "tester",
@@ -27165,6 +27225,11 @@ Search.appendIndex(
             "name": "testCreatesAndQueuesCampaignFromStdin",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-SendCommandTest.html#method_testCreatesAndQueuesCampaignFromStdin"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\SendCommandTest\u003A\u003AtestListNamesWithSpacesAreNotSplit\u0028\u0029",
+            "name": "testListNamesWithSpacesAreNotSplit",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-SendCommandTest.html#method_testListNamesWithSpacesAreNotSplit"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\SendCommandTest\u003A\u003AtestUnknownListFails\u0028\u0029",
             "name": "testUnknownListFails",
@@ -30316,6 +30381,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Manager-ListMessageManagerTest.html#method_testIsMessageAssociatedWithList"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Manager\\ListMessageManagerTest\u003A\u003AtestAssociateMessageWithListAddsToInMemoryCollection\u0028\u0029",
+            "name": "testAssociateMessageWithListAddsToInMemoryCollection",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Manager-ListMessageManagerTest.html#method_testAssociateMessageWithListAddsToInMemoryCollection"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Manager\\ListMessageManagerTest\u003A\u003AtestAssociateMessageWithLists\u0028\u0029",
             "name": "testAssociateMessageWithLists",
             "summary": "",
@@ -31856,10 +31926,20 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-BlacklistEmailCommandTest.html#method_testAlreadyBlacklistedOnlyEnsuresFlag"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\BlacklistEmailCommandTest\u003A\u003AtestExistingBlacklistRowOfUnknownSubscriberIsNotAddedAgain\u0028\u0029",
+            "name": "testExistingBlacklistRowOfUnknownSubscriberIsNotAddedAgain",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-BlacklistEmailCommandTest.html#method_testExistingBlacklistRowOfUnknownSubscriberIsNotAddedAgain"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\BlacklistEmailCommandTest\u003A\u003AtestDateIsAppliedToBlacklistEntry\u0028\u0029",
             "name": "testDateIsAppliedToBlacklistEntry",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-BlacklistEmailCommandTest.html#method_testDateIsAppliedToBlacklistEntry"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\BlacklistEmailCommandTest\u003A\u003AtestFailureInsideTransactionIsReportedAndNotCommitted\u0028\u0029",
+            "name": "testFailureInsideTransactionIsReportedAndNotCommitted",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-BlacklistEmailCommandTest.html#method_testFailureInsideTransactionIsReportedAndNotCommitted"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\BlacklistEmailCommandTest\u003A\u003AtestFailureIsReported\u0028\u0029",
             "name": "testFailureIsReported",
@@ -31885,6 +31965,11 @@ Search.appendIndex(
             "name": "entityManager",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-BlacklistEmailCommandTest.html#property_entityManager"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\BlacklistEmailCommandTest\u003A\u003A\u0024translator",
+            "name": "translator",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-BlacklistEmailCommandTest.html#property_translator"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\BlacklistEmailCommandTest\u003A\u003A\u0024tester",
             "name": "tester",
@@ -31976,6 +32061,16 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testMissingListsIsInvalid"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\ImportSubscribersCommandTest\u003A\u003AtestAnyInvalidListTokenRejectsTheWholeOption\u0028\u0029",
+            "name": "testAnyInvalidListTokenRejectsTheWholeOption",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testAnyInvalidListTokenRejectsTheWholeOption"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\ImportSubscribersCommandTest\u003A\u003AinvalidListOptions\u0028\u0029",
+            "name": "invalidListOptions",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_invalidListOptions"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\ImportSubscribersCommandTest\u003A\u003AtestUnknownAdminIsInvalid\u0028\u0029",
             "name": "testUnknownAdminIsInvalid",
             "summary": "",
@@ -31985,6 +32080,16 @@ Search.appendIndex(
             "name": "testImportsWithLegacyCliDefaults",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testImportsWithLegacyCliDefaults"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\ImportSubscribersCommandTest\u003A\u003AtestOperationalFailureReturnsFailure\u0028\u0029",
+            "name": "testOperationalFailureReturnsFailure",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testOperationalFailureReturnsFailure"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\ImportSubscribersCommandTest\u003A\u003AtestInvalidEmailSkipsStillSucceed\u0028\u0029",
+            "name": "testInvalidEmailSkipsStillSucceed",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testInvalidEmailSkipsStillSucceed"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\ImportSubscribersCommandTest\u003A\u003AtestFlagsAndAdminArePassedAndErrorsPrinted\u0028\u0029",
             "name": "testFlagsAndAdminArePassedAndErrorsPrinted",
@@ -32036,10 +32141,25 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-UpdateTldsCommandTest.html#method_testFailsWhenDownloadFailed"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\UpdateTldsCommandTest\u003A\u003AtestAttemptIsFlushedBeforeDownloadAndResultAfterwards\u0028\u0029",
+            "name": "testAttemptIsFlushedBeforeDownloadAndResultAfterwards",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-UpdateTldsCommandTest.html#method_testAttemptIsFlushedBeforeDownloadAndResultAfterwards"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\UpdateTldsCommandTest\u003A\u003AtestNothingIsFlushedWhenSkipped\u0028\u0029",
+            "name": "testNothingIsFlushedWhenSkipped",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-UpdateTldsCommandTest.html#method_testNothingIsFlushedWhenSkipped"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\UpdateTldsCommandTest\u003A\u003A\u0024service",
             "name": "service",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-UpdateTldsCommandTest.html#property_service"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\UpdateTldsCommandTest\u003A\u003A\u0024entityManager",
+            "name": "entityManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-UpdateTldsCommandTest.html#property_entityManager"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Command\\UpdateTldsCommandTest\u003A\u003A\u0024tester",
             "name": "tester",
@@ -32415,6 +32535,26 @@ Search.appendIndex(
             "name": "subject",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Repository-SubscriptionRepositoryTest.html#property_subject"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\ArrayToDtoMapperTest",
+            "name": "ArrayToDtoMapperTest",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Service-ArrayToDtoMapperTest.html"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\ArrayToDtoMapperTest\u003A\u003AtestLegacyPhplist3HeadersAreMapped\u0028\u0029",
+            "name": "testLegacyPhplist3HeadersAreMapped",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Service-ArrayToDtoMapperTest.html#method_testLegacyPhplist3HeadersAreMapped"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\ArrayToDtoMapperTest\u003A\u003AtestProjectHeadersRetainHtmlEmailAndExtraData\u0028\u0029",
+            "name": "testProjectHeadersRetainHtmlEmailAndExtraData",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Service-ArrayToDtoMapperTest.html#method_testProjectHeadersRetainHtmlEmailAndExtraData"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\ArrayToDtoMapperTest\u003A\u003AtestProjectHeaderWinsOverLegacyHeader\u0028\u0029",
+            "name": "testProjectHeaderWinsOverLegacyHeader",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Service-ArrayToDtoMapperTest.html#method_testProjectHeaderWinsOverLegacyHeader"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\AttributeValueResolverTest",
             "name": "AttributeValueResolverTest",
@@ -33536,6 +33676,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Service-SubscriberCsvImporterTest.html#method_testImportCountsSubscriberWhoseEmailIsInBlacklistTable"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\SubscriberCsvImporterTest\u003A\u003AtestImportCountsUnknownListAsOperationalFailureNotInvalidEmail\u0028\u0029",
+            "name": "testImportCountsUnknownListAsOperationalFailureNotInvalidEmail",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Service-SubscriberCsvImporterTest.html#method_testImportCountsUnknownListAsOperationalFailureNotInvalidEmail"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\SubscriberCsvImporterTest\u003A\u003AtestImportIgnoresBlacklistedFlagWhenEmailIsNotInBlacklistTable\u0028\u0029",
             "name": "testImportIgnoresBlacklistedFlagWhenEmailIsNotInBlacklistTable",
             "summary": "",
@@ -33696,6 +33841,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Service-TldListServiceTest.html#method_service"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\TldListServiceTest\u003A\u003Arefresh\u0028\u0029",
+            "name": "refresh",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Service-TldListServiceTest.html#method_refresh"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\TldListServiceTest\u003A\u003AremoteList\u0028\u0029",
             "name": "remoteList",
             "summary": "",
@@ -33760,11 +33910,6 @@ Search.appendIndex(
             "name": "configRepository",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Service-TldListServiceTest.html#property_configRepository"
-        },                {
-            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\TldListServiceTest\u003A\u003A\u0024entityManager",
-            "name": "entityManager",
-            "summary": "",
-            "url": "classes/PhpList-Core-Tests-Unit-Domain-Subscription-Service-TldListServiceTest.html#property_entityManager"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Subscription\\Service\\TldListServiceTest\u003A\u003A\u0024configs",
             "name": "configs",

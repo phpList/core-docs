@@ -193,6 +193,18 @@
 </h4>
 <dl class="phpdocumentor-table-of-contents">
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_invalidListOptions">invalidListOptions()</a>
+    <span>
+                                &nbsp;: array&lt;string, array{string}&gt;    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testAnyInvalidListTokenRejectsTheWholeOption">testAnyInvalidListTokenRejectsTheWholeOption()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testFlagsAndAdminArePassedAndErrorsPrinted">testFlagsAndAdminArePassedAndErrorsPrinted()</a>
     <span>
                                 &nbsp;: void    </span>
@@ -205,6 +217,12 @@
 </dt>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testInvalidEmailSkipsStillSucceed">testInvalidEmailSkipsStillSucceed()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testMissingFileIsInvalid">testMissingFileIsInvalid()</a>
     <span>
                                 &nbsp;: void    </span>
@@ -212,6 +230,12 @@
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testMissingListsIsInvalid">testMissingListsIsInvalid()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testOperationalFailureReturnsFailure">testOperationalFailureReturnsFailure()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
@@ -415,6 +439,103 @@
             -public
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_invalidListOptions">
+        invalidListOptions()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_invalidListOptions" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php"><a href="files/tests-unit-domain-subscription-command-importsubscriberscommandtest.html"><abbr title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php">ImportSubscribersCommandTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">80</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">invalidListOptions</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string, array{string}&gt;</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string, array{string}&gt;</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_testAnyInvalidListTokenRejectsTheWholeOption">
+        testAnyInvalidListTokenRejectsTheWholeOption()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testAnyInvalidListTokenRejectsTheWholeOption" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php"><a href="files/tests-unit-domain-subscription-command-importsubscriberscommandtest.html"><abbr title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php">ImportSubscribersCommandTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">70</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">testAnyInvalidListTokenRejectsTheWholeOption</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$option</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$option</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_testAnyInvalidListTokenRejectsTheWholeOption_tags">
+        Tags
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testAnyInvalidListTokenRejectsTheWholeOption_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">dataProvider</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                                                            <section class="phpdocumentor-description"><p>invalidListOptions</p>
+</section>
+
+                                    </dd>
+                        </dl>
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_testFlagsAndAdminArePassedAndErrorsPrinted">
         testFlagsAndAdminArePassedAndErrorsPrinted()
         <a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testFlagsAndAdminArePassedAndErrorsPrinted" class="headerlink"><i class="fas fa-link"></i></a>
@@ -423,7 +544,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php"><a href="files/tests-unit-domain-subscription-command-importsubscriberscommandtest.html"><abbr title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php">ImportSubscribersCommandTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">98</span>
+    <span class="phpdocumentor-element-found-in__line">143</span>
 
     </aside>
 
@@ -457,7 +578,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php"><a href="files/tests-unit-domain-subscription-command-importsubscriberscommandtest.html"><abbr title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php">ImportSubscribersCommandTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">79</span>
+    <span class="phpdocumentor-element-found-in__line">102</span>
 
     </aside>
 
@@ -465,6 +586,40 @@
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">testImportsWithLegacyCliDefaults</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_testInvalidEmailSkipsStillSucceed">
+        testInvalidEmailSkipsStillSucceed()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testInvalidEmailSkipsStillSucceed" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php"><a href="files/tests-unit-domain-subscription-command-importsubscriberscommandtest.html"><abbr title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php">ImportSubscribersCommandTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">133</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">testInvalidEmailSkipsStillSucceed</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -551,6 +706,40 @@
             -public
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_testOperationalFailureReturnsFailure">
+        testOperationalFailureReturnsFailure()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testOperationalFailureReturnsFailure" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php"><a href="files/tests-unit-domain-subscription-command-importsubscriberscommandtest.html"><abbr title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php">ImportSubscribersCommandTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">121</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">testOperationalFailureReturnsFailure</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_testUnknownAdminIsInvalid">
         testUnknownAdminIsInvalid()
         <a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testUnknownAdminIsInvalid" class="headerlink"><i class="fas fa-link"></i></a>
@@ -559,7 +748,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php"><a href="files/tests-unit-domain-subscription-command-importsubscriberscommandtest.html"><abbr title="tests/Unit/Domain/Subscription/Command/ImportSubscribersCommandTest.php">ImportSubscribersCommandTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">69</span>
+    <span class="phpdocumentor-element-found-in__line">92</span>
 
     </aside>
 
@@ -727,10 +916,14 @@
                         <li class="phpdocumentor-on-this-page-section__title">Methods</li>
             <li>
                 <ul class="phpdocumentor-list -clean">
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_invalidListOptions">invalidListOptions()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testAnyInvalidListTokenRejectsTheWholeOption">testAnyInvalidListTokenRejectsTheWholeOption()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testFlagsAndAdminArePassedAndErrorsPrinted">testFlagsAndAdminArePassedAndErrorsPrinted()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testImportsWithLegacyCliDefaults">testImportsWithLegacyCliDefaults()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testInvalidEmailSkipsStillSucceed">testInvalidEmailSkipsStillSucceed()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testMissingFileIsInvalid">testMissingFileIsInvalid()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testMissingListsIsInvalid">testMissingListsIsInvalid()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testOperationalFailureReturnsFailure">testOperationalFailureReturnsFailure()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_testUnknownAdminIsInvalid">testUnknownAdminIsInvalid()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_setUp">setUp()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Subscription-Command-ImportSubscribersCommandTest.html#method_tearDown">tearDown()</a></li>

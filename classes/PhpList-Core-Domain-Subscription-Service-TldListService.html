@@ -124,7 +124,7 @@
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">21</span>
+    <span class="phpdocumentor-element-found-in__line">20</span>
 
     </aside>
 
@@ -195,12 +195,6 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
 </dt>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a class="" href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#property_entityManager">$entityManager</a>
-    <span>
-                        &nbsp;: <abbr title="\Doctrine\ORM\EntityManagerInterface">EntityManagerInterface</abbr>            </span>
-</dt>
-
-            <dt class="phpdocumentor-table-of-contents__entry -property -private">
     <a class="" href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#property_httpClient">$httpClient</a>
     <span>
                         &nbsp;: <abbr title="\Symfony\Contracts\HttpClient\HttpClientInterface">HttpClientInterface</abbr>            </span>
@@ -239,6 +233,13 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
 </dt>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_finishRefresh">finishRefresh()</a>
+    <span>
+                                &nbsp;: <a href="classes/PhpList-Core-Domain-Subscription-Model-Dto-TldRefreshResult.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Dto\TldRefreshResult">TldRefreshResult</abbr></a>    </span>
+</dt>
+<dd>Step 2 of a refresh: downloads and stores the list (not flushed, see startRefresh()).</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_getTlds">getTlds()</a>
     <span>
                                 &nbsp;: array&lt;int, string&gt;    </span>
@@ -258,11 +259,13 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
 <dd>Parses IANA&#039;s file format: &quot;# comment&quot; header line, then one TLD per line.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
-    <a class="" href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_refresh">refresh()</a>
+    <a class="" href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_startRefresh">startRefresh()</a>
     <span>
-                                &nbsp;: <a href="classes/PhpList-Core-Domain-Subscription-Model-Dto-TldRefreshResult.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Dto\TldRefreshResult">TldRefreshResult</abbr></a>    </span>
+                                &nbsp;: <a href="classes/PhpList-Core-Domain-Subscription-Model-Dto-TldRefreshResult.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Dto\TldRefreshResult">TldRefreshResult</abbr></a>|null    </span>
 </dt>
-<dd>Downloads the list unless it was refreshed in the last 30 days (or $force is set).</dd>
+<dd>Step 1 of a refresh. Returns a &quot;skipped&quot; result when the list was refreshed in the last 30 days (unless
+$force is set). Otherwise, records the attempt time and returns null; time is meant to be stored before
+downloading, so a failing download is not retried on every call.</dd>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -private">
     <a class="" href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_bundledTlds">bundledTlds()</a>
@@ -315,7 +318,7 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">23</span>
+    <span class="phpdocumentor-element-found-in__line">22</span>
 
     </aside>
 
@@ -345,7 +348,7 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">26</span>
+    <span class="phpdocumentor-element-found-in__line">24</span>
 
     </aside>
 
@@ -375,7 +378,7 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">24</span>
+    <span class="phpdocumentor-element-found-in__line">23</span>
 
     </aside>
 
@@ -421,7 +424,7 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">36</span>
+    <span class="phpdocumentor-element-found-in__line">33</span>
 
     </aside>
 
@@ -472,7 +475,7 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">33</span>
+    <span class="phpdocumentor-element-found-in__line">31</span>
 
     </aside>
 
@@ -482,43 +485,6 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
         <span class="phpdocumentor-signature__visibility">private</span>
             <span class="phpdocumentor-signature__type"><a href="classes/PhpList-Core-Domain-Configuration-Repository-ConfigRepository.html"><abbr title="\PhpList\Core\Domain\Configuration\Repository\ConfigRepository">ConfigRepository</abbr></a></span>
     <span class="phpdocumentor-signature__name">$configRepository</span>
-    </code>
-
-    
-    
-    
-
-        
-        
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -private
-                                                -read-only                    "
->
-    <h4 class="phpdocumentor-element__name" id="property_entityManager">
-        $entityManager
-        <a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#property_entityManager" class="headerlink"><i class="fas fa-link"></i></a>
-
-        <span class="phpdocumentor-element__modifiers">
-                        <small class="phpdocumentor-element__modifier">read-only</small>                    </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">34</span>
-
-    </aside>
-
-    
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-        <span class="phpdocumentor-signature__visibility">private</span>
-            <span class="phpdocumentor-signature__type"><abbr title="\Doctrine\ORM\EntityManagerInterface">EntityManagerInterface</abbr></span>
-    <span class="phpdocumentor-signature__name">$entityManager</span>
     </code>
 
     
@@ -546,7 +512,7 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">32</span>
+    <span class="phpdocumentor-element-found-in__line">30</span>
 
     </aside>
 
@@ -583,7 +549,7 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">29</span>
+    <span class="phpdocumentor-element-found-in__line">27</span>
 
     </aside>
 
@@ -620,7 +586,7 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">35</span>
+    <span class="phpdocumentor-element-found-in__line">32</span>
 
     </aside>
 
@@ -657,7 +623,7 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">38</span>
+    <span class="phpdocumentor-element-found-in__line">35</span>
 
     </aside>
 
@@ -699,14 +665,14 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">31</span>
+    <span class="phpdocumentor-element-found-in__line">29</span>
 
     </aside>
 
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><abbr title="\Symfony\Contracts\HttpClient\HttpClientInterface">HttpClientInterface</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$httpClient</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Configuration-Repository-ConfigRepository.html"><abbr title="\PhpList\Core\Domain\Configuration\Repository\ConfigRepository">ConfigRepository</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$configRepository</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><abbr title="\Doctrine\ORM\EntityManagerInterface">EntityManagerInterface</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$entityManager</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><abbr title="\Psr\Log\LoggerInterface">LoggerInterface</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$logger</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$bundledListPath</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$sourceUrl</span><span> = </span><span class="phpdocumentor-signature__argument__default-value"><abbr title="\self::SOURCE_URL">self::SOURCE_URL</abbr></span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><abbr title="\Symfony\Contracts\HttpClient\HttpClientInterface">HttpClientInterface</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$httpClient</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Configuration-Repository-ConfigRepository.html"><abbr title="\PhpList\Core\Domain\Configuration\Repository\ConfigRepository">ConfigRepository</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$configRepository</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><abbr title="\Psr\Log\LoggerInterface">LoggerInterface</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$logger</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$bundledListPath</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$sourceUrl</span><span> = </span><span class="phpdocumentor-signature__argument__default-value"><abbr title="\self::SOURCE_URL">self::SOURCE_URL</abbr></span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -724,13 +690,6 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
                     <dt class="phpdocumentor-argument-list__entry">
                 <span class="phpdocumentor-argument-list__argument__name">$configRepository</span>
                 : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpList-Core-Domain-Configuration-Repository-ConfigRepository.html"><abbr title="\PhpList\Core\Domain\Configuration\Repository\ConfigRepository">ConfigRepository</abbr></a></span>
-                            </dt>
-            <dd class="phpdocumentor-argument-list__definition">
-                
-            </dd>
-                    <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-argument-list__argument__name">$entityManager</span>
-                : <span class="phpdocumentor-argument-list__argument__type"><abbr title="\Doctrine\ORM\EntityManagerInterface">EntityManagerInterface</abbr></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -770,6 +729,45 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
             -public
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_finishRefresh">
+        finishRefresh()
+        <a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_finishRefresh" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">58</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Step 2 of a refresh: downloads and stores the list (not flushed, see startRefresh()).</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">finishRefresh</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpList-Core-Domain-Subscription-Model-Dto-TldRefreshResult.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Dto\TldRefreshResult">TldRefreshResult</abbr></a></span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpList-Core-Domain-Subscription-Model-Dto-TldRefreshResult.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Dto\TldRefreshResult">TldRefreshResult</abbr></a></span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_getTlds">
         getTlds()
         <a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_getTlds" class="headerlink"><i class="fas fa-link"></i></a>
@@ -778,7 +776,7 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">76</span>
+    <span class="phpdocumentor-element-found-in__line">79</span>
 
     </aside>
 
@@ -820,7 +818,7 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">86</span>
+    <span class="phpdocumentor-element-found-in__line">89</span>
 
     </aside>
 
@@ -868,7 +866,7 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">100</span>
+    <span class="phpdocumentor-element-found-in__line">103</span>
 
     </aside>
 
@@ -913,31 +911,30 @@ config item, like phplist3&#039;s refreshTlds(), and answers whether a TLD is on
             -public
                                                         "
 >
-    <h4 class="phpdocumentor-element__name" id="method_refresh">
-        refresh()
-        <a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_refresh" class="headerlink"><i class="fas fa-link"></i></a>
+    <h4 class="phpdocumentor-element__name" id="method_startRefresh">
+        startRefresh()
+        <a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_startRefresh" class="headerlink"><i class="fas fa-link"></i></a>
 
     </h4>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">47</span>
+    <span class="phpdocumentor-element-found-in__line">44</span>
 
     </aside>
 
-        <p class="phpdocumentor-summary">Downloads the list unless it was refreshed in the last 30 days (or $force is set).</p>
+        <p class="phpdocumentor-summary">Step 1 of a refresh. Returns a &quot;skipped&quot; result when the list was refreshed in the last 30 days (unless
+$force is set). Otherwise, records the attempt time and returns null; time is meant to be stored before
+downloading, so a failing download is not retried on every call.</p>
 
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">refresh</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$force</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpList-Core-Domain-Subscription-Model-Dto-TldRefreshResult.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Dto\TldRefreshResult">TldRefreshResult</abbr></a></span></code>
+                    <span class="phpdocumentor-signature__name">startRefresh</span><span>(</span><span class="phpdocumentor-signature__argument"><span>[</span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$force</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">false</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpList-Core-Domain-Subscription-Model-Dto-TldRefreshResult.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Dto\TldRefreshResult">TldRefreshResult</abbr></a>|null</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
     
-        <section class="phpdocumentor-description"><p>As in phplist3 the sync time is stored before downloading, so a failing download is not retried
-on every call.</p>
-</section>
-
+    
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
@@ -955,7 +952,7 @@ on every call.</p>
     
             <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
-        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpList-Core-Domain-Subscription-Model-Dto-TldRefreshResult.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Dto\TldRefreshResult">TldRefreshResult</abbr></a></span>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpList-Core-Domain-Subscription-Model-Dto-TldRefreshResult.html"><abbr title="\PhpList\Core\Domain\Subscription\Model\Dto\TldRefreshResult">TldRefreshResult</abbr></a>|null</span>
             </section>
 
 </article>
@@ -973,7 +970,7 @@ on every call.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">145</span>
+    <span class="phpdocumentor-element-found-in__line">148</span>
 
     </aside>
 
@@ -1011,7 +1008,7 @@ on every call.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">117</span>
+    <span class="phpdocumentor-element-found-in__line">120</span>
 
     </aside>
 
@@ -1053,7 +1050,7 @@ on every call.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">173</span>
+    <span class="phpdocumentor-element-found-in__line">175</span>
 
     </aside>
 
@@ -1104,7 +1101,7 @@ on every call.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">158</span>
+    <span class="phpdocumentor-element-found-in__line">161</span>
 
     </aside>
 
@@ -1142,7 +1139,7 @@ on every call.</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Service/TldListService.php"><a href="files/src-domain-subscription-service-tldlistservice.html"><abbr title="src/Domain/Subscription/Service/TldListService.php">TldListService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">166</span>
+    <span class="phpdocumentor-element-found-in__line">169</span>
 
     </aside>
 
@@ -1205,7 +1202,6 @@ on every call.</p>
                     <ul class="phpdocumentor-list -clean">
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#property_bundledListPath">$bundledListPath</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#property_configRepository">$configRepository</a></li>
-                                                    <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#property_entityManager">$entityManager</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#property_httpClient">$httpClient</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#property_knownTlds">$knownTlds</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#property_logger">$logger</a></li>
@@ -1217,10 +1213,11 @@ on every call.</p>
             <li>
                 <ul class="phpdocumentor-list -clean">
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method___construct">__construct()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_finishRefresh">finishRefresh()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_getTlds">getTlds()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_isKnownTld">isKnownTld()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_parseList">parseList()</a></li>
-                                            <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_refresh">refresh()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_startRefresh">startRefresh()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_bundledTlds">bundledTlds()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_fetchRemote">fetchRemote()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Service-TldListService.html#method_saveConfig">saveConfig()</a></li>

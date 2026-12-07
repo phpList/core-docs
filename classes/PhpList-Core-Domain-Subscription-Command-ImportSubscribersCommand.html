@@ -225,6 +225,12 @@ confirmations (the legacy CLI never did).</p>
 </dt>
 
             <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/PhpList-Core-Domain-Subscription-Command-ImportSubscribersCommand.html#method_parseListIds">parseListIds()</a>
+    <span>
+                                &nbsp;: array&lt;string|int, int&gt;|null    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
     <a class="" href="classes/PhpList-Core-Domain-Subscription-Command-ImportSubscribersCommand.html#method_resolveAdmin">resolveAdmin()</a>
     <span>
                                 &nbsp;: <a href="classes/PhpList-Core-Domain-Identity-Model-Administrator.html"><abbr title="\PhpList\Core\Domain\Identity\Model\Administrator">Administrator</abbr></a>|false|null    </span>
@@ -515,6 +521,58 @@ confirmations (the legacy CLI never did).</p>
             -private
                                                         "
 >
+    <h4 class="phpdocumentor-element__name" id="method_parseListIds">
+        parseListIds()
+        <a href="classes/PhpList-Core-Domain-Subscription-Command-ImportSubscribersCommand.html#method_parseListIds" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Command/ImportSubscribersCommand.php"><a href="files/src-domain-subscription-command-importsubscriberscommand.html"><abbr title="src/Domain/Subscription/Command/ImportSubscribersCommand.php">ImportSubscribersCommand.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">104</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">parseListIds</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$option</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, int&gt;|null</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$option</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string|int, int&gt;|null</span>
+                    &mdash;
+                <section class="phpdocumentor-description"><p>unique list ids, or null when the option is empty or any value is not a positive id</p>
+</section>
+
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
     <h4 class="phpdocumentor-element__name" id="method_resolveAdmin">
         resolveAdmin()
         <a href="classes/PhpList-Core-Domain-Subscription-Command-ImportSubscribersCommand.html#method_resolveAdmin" class="headerlink"><i class="fas fa-link"></i></a>
@@ -523,7 +581,7 @@ confirmations (the legacy CLI never did).</p>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Subscription/Command/ImportSubscribersCommand.php"><a href="files/src-domain-subscription-command-importsubscriberscommand.html"><abbr title="src/Domain/Subscription/Command/ImportSubscribersCommand.php">ImportSubscribersCommand.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">108</span>
+    <span class="phpdocumentor-element-found-in__line">118</span>
 
     </aside>
 
@@ -595,6 +653,7 @@ confirmations (the legacy CLI never did).</p>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Command-ImportSubscribersCommand.html#method___construct">__construct()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Command-ImportSubscribersCommand.html#method_configure">configure()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Command-ImportSubscribersCommand.html#method_execute">execute()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Command-ImportSubscribersCommand.html#method_parseListIds">parseListIds()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Subscription-Command-ImportSubscribersCommand.html#method_resolveAdmin">resolveAdmin()</a></li>
                                     </ul>
             </li>
