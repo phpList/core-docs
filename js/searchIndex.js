@@ -26966,6 +26966,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-ProcessBouncesCommandTest.html#method_setUp"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\ProcessBouncesCommandTest\u003A\u003AsendProcess\u0028\u0029",
+            "name": "sendProcess",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-ProcessBouncesCommandTest.html#method_sendProcess"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\ProcessBouncesCommandTest\u003A\u003AtestExecuteWhenLockNotAcquired\u0028\u0029",
             "name": "testExecuteWhenLockNotAcquired",
             "summary": "",
@@ -31280,6 +31285,11 @@ Search.appendIndex(
             "name": "testProcessWithMultipleMailboxesAndDefaults",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Processor-PopBounceProcessorTest.html#method_testProcessWithMultipleMailboxesAndDefaults"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Processor\\PopBounceProcessorTest\u003A\u003AtestPortMayCarryConnectionFlags\u0028\u0029",
+            "name": "testPortMayCarryConnectionFlags",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Processor-PopBounceProcessorTest.html#method_testPortMayCarryConnectionFlags"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Processor\\PopBounceProcessorTest\u003A\u003A\u0024service",
             "name": "service",
