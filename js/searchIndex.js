@@ -15586,6 +15586,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-WebklexBounceProcessingService.html#property_purgeUnprocessed"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\WebklexBounceProcessingService\u003A\u003A\u0024entityManager",
+            "name": "entityManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-WebklexBounceProcessingService.html#property_entityManager"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\WebklexImapClientFactory",
             "name": "WebklexImapClientFactory",
             "summary": "",
@@ -30191,6 +30196,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Manager-BounceManagerTest.html#method_testDeleteDelegatesToRepository"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Manager\\BounceManagerTest\u003A\u003AtestDeleteAlsoRemovesRowsPointingAtTheBounce\u0028\u0029",
+            "name": "testDeleteAlsoRemovesRowsPointingAtTheBounce",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Manager-BounceManagerTest.html#method_testDeleteAlsoRemovesRowsPointingAtTheBounce"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Manager\\BounceManagerTest\u003A\u003AtestGetAllReturnsArray\u0028\u0029",
             "name": "testGetAllReturnsArray",
             "summary": "",
@@ -31435,6 +31445,51 @@ Search.appendIndex(
             "name": "ispProvider",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SendRateLimiterTest.html#property_ispProvider"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest",
+            "name": "SubscriberBlacklistServiceTest",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003AsetUp\u0028\u0029",
+            "name": "setUp",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#method_setUp"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003AtestBlacklistWithoutRequestStillWritesHistoryAndSetsFlag\u0028\u0029",
+            "name": "testBlacklistWithoutRequestStillWritesHistoryAndSetsFlag",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#method_testBlacklistWithoutRequestStillWritesHistoryAndSetsFlag"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003AtestBlacklistRecordsRequestAddressWhenThereIsARequest\u0028\u0029",
+            "name": "testBlacklistRecordsRequestAddressWhenThereIsARequest",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#method_testBlacklistRecordsRequestAddressWhenThereIsARequest"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003A\u0024entityManager",
+            "name": "entityManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#property_entityManager"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003A\u0024blacklistManager",
+            "name": "blacklistManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#property_blacklistManager"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003A\u0024historyManager",
+            "name": "historyManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#property_historyManager"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003A\u0024requestStack",
+            "name": "requestStack",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#property_requestStack"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003A\u0024subject",
+            "name": "subject",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#property_subject"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SystemMailConstructorTest",
             "name": "SystemMailConstructorTest",
