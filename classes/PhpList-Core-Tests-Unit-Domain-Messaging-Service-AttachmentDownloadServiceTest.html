@@ -131,7 +131,7 @@
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">15</span>
+    <span class="phpdocumentor-element-found-in__line">17</span>
 
     </aside>
 
@@ -177,7 +177,31 @@
 </h4>
 <dl class="phpdocumentor-table-of-contents">
             <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_rejectedUidProvider">rejectedUidProvider()</a>
+    <span>
+                                &nbsp;: array&lt;string|int, mixed&gt;    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testForwardTokenWorksForItsAttachmentOnly">testForwardTokenWorksForItsAttachmentOnly()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
     <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testGuessesMimeTypeAndProvidesStream">testGuessesMimeTypeAndProvidesStream()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testRejectsUidsThatAreNotASignedTokenForThisAttachment">testRejectsUidsThatAreNotASignedTokenForThisAttachment()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testRejectsValidTokenOfUnknownSubscriber">testRejectsValidTokenOfUnknownSubscriber()</a>
     <span>
                                 &nbsp;: void    </span>
 </dt>
@@ -212,6 +236,24 @@
                                 &nbsp;: void    </span>
 </dt>
 
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_attachmentWithFile">attachmentWithFile()</a>
+    <span>
+                                &nbsp;: <a href="classes/PhpList-Core-Domain-Messaging-Model-Attachment.html"><abbr title="\PhpList\Core\Domain\Messaging\Model\Attachment">Attachment</abbr></a>    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_makeService">makeService()</a>
+    <span>
+                                &nbsp;: <a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadService.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\AttachmentDownloadService">AttachmentDownloadService</abbr></a>    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_token">token()</a>
+    <span>
+                                &nbsp;: string    </span>
+</dt>
+
     </dl>
 
 
@@ -242,7 +284,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">17</span>
+    <span class="phpdocumentor-element-found-in__line">19</span>
 
     </aside>
 
@@ -274,6 +316,78 @@
         class="phpdocumentor-element
             -method
             -public
+                                    -static                    "
+>
+    <h4 class="phpdocumentor-element__name" id="method_rejectedUidProvider">
+        rejectedUidProvider()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_rejectedUidProvider" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">79</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+            <span class="phpdocumentor-signature__static">static</span>        <span class="phpdocumentor-signature__name">rejectedUidProvider</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">array&lt;string|int, mixed&gt;</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_testForwardTokenWorksForItsAttachmentOnly">
+        testForwardTokenWorksForItsAttachmentOnly()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testForwardTokenWorksForItsAttachmentOnly" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">93</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">testForwardTokenWorksForItsAttachmentOnly</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
                                                         "
 >
     <h4 class="phpdocumentor-element__name" id="method_testGuessesMimeTypeAndProvidesStream">
@@ -284,7 +398,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">91</span>
+    <span class="phpdocumentor-element-found-in__line">166</span>
 
     </aside>
 
@@ -292,6 +406,99 @@
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">testGuessesMimeTypeAndProvidesStream</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_testRejectsUidsThatAreNotASignedTokenForThisAttachment">
+        testRejectsUidsThatAreNotASignedTokenForThisAttachment()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testRejectsUidsThatAreNotASignedTokenForThisAttachment" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">71</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">testRejectsUidsThatAreNotASignedTokenForThisAttachment</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$uid</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$uid</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+    <h5 class="phpdocumentor-tag-list__heading" id="method_testRejectsUidsThatAreNotASignedTokenForThisAttachment_tags">
+        Tags
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testRejectsUidsThatAreNotASignedTokenForThisAttachment_tags" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h5>
+    <dl class="phpdocumentor-tag-list">
+                    <dt class="phpdocumentor-tag-list__entry">
+                <span class="phpdocumentor-tag__name">dataProvider</span>
+            </dt>
+                            <dd class="phpdocumentor-tag-list__definition">
+                                                                                                            <section class="phpdocumentor-description"><p>rejectedUidProvider</p>
+</section>
+
+                                    </dd>
+                        </dl>
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_testRejectsValidTokenOfUnknownSubscriber">
+        testRejectsValidTokenOfUnknownSubscriber()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testRejectsValidTokenOfUnknownSubscriber" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">104</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">testRejectsValidTokenOfUnknownSubscriber</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -318,7 +525,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">66</span>
+    <span class="phpdocumentor-element-found-in__line">140</span>
 
     </aside>
 
@@ -352,7 +559,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">54</span>
+    <span class="phpdocumentor-element-found-in__line">127</span>
 
     </aside>
 
@@ -386,7 +593,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">42</span>
+    <span class="phpdocumentor-element-found-in__line">114</span>
 
     </aside>
 
@@ -420,7 +627,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">19</span>
+    <span class="phpdocumentor-element-found-in__line">21</span>
 
     </aside>
 
@@ -454,7 +661,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">27</span>
+    <span class="phpdocumentor-element-found-in__line">29</span>
 
     </aside>
 
@@ -473,6 +680,157 @@
         
     
     
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_attachmentWithFile">
+        attachmentWithFile()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_attachmentWithFile" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">59</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">attachmentWithFile</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$id</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpList-Core-Domain-Messaging-Model-Attachment.html"><abbr title="\PhpList\Core\Domain\Messaging\Model\Attachment">Attachment</abbr></a></span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$id</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpList-Core-Domain-Messaging-Model-Attachment.html"><abbr title="\PhpList\Core\Domain\Messaging\Model\Attachment">Attachment</abbr></a></span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_makeService">
+        makeService()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_makeService" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">44</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">makeService</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html"><abbr title="\PhpList\Core\Domain\Subscription\Repository\SubscriberRepository">SubscriberRepository</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$repo</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type"><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadService.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\AttachmentDownloadService">AttachmentDownloadService</abbr></a></span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$repo</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html"><abbr title="\PhpList\Core\Domain\Subscription\Repository\SubscriberRepository">SubscriberRepository</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type"><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadService.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\AttachmentDownloadService">AttachmentDownloadService</abbr></a></span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_token">
+        token()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_token" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php"><a href="files/tests-unit-domain-messaging-service-attachmentdownloadservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/AttachmentDownloadServiceTest.php">AttachmentDownloadServiceTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">54</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">token</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$id</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$scope</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$id</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$scope</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string</span>
+            </section>
+
 </article>
             </section>
 
@@ -503,12 +861,19 @@
                         <li class="phpdocumentor-on-this-page-section__title">Methods</li>
             <li>
                 <ul class="phpdocumentor-list -clean">
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_rejectedUidProvider">rejectedUidProvider()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testForwardTokenWorksForItsAttachmentOnly">testForwardTokenWorksForItsAttachmentOnly()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testGuessesMimeTypeAndProvidesStream">testGuessesMimeTypeAndProvidesStream()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testRejectsUidsThatAreNotASignedTokenForThisAttachment">testRejectsUidsThatAreNotASignedTokenForThisAttachment()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testRejectsValidTokenOfUnknownSubscriber">testRejectsValidTokenOfUnknownSubscriber()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testReturnsDownloadableWithExplicitMimeType">testReturnsDownloadableWithExplicitMimeType()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testThrowsWhenFileDoesNotExist">testThrowsWhenFileDoesNotExist()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testThrowsWhenFilenameIsEmpty">testThrowsWhenFilenameIsEmpty()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_setUp">setUp()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_tearDown">tearDown()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_attachmentWithFile">attachmentWithFile()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_makeService">makeService()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_token">token()</a></li>
                                     </ul>
             </li>
                     </ul>

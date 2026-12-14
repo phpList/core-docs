@@ -156,12 +156,6 @@
 </h4>
 <dl class="phpdocumentor-table-of-contents">
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
-    <a class="" href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_attachmentDownloadUrl">$attachmentDownloadUrl</a>
-    <span>
-                        &nbsp;: string            </span>
-</dt>
-
-            <dt class="phpdocumentor-table-of-contents__entry -property -private">
     <a class="" href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_attachmentRepository">$attachmentRepository</a>
     <span>
                         &nbsp;: <a href="classes/PhpList-Core-Domain-Messaging-Repository-AttachmentRepository.html"><abbr title="\PhpList\Core\Domain\Messaging\Repository\AttachmentRepository">AttachmentRepository</abbr></a>            </span>
@@ -183,6 +177,12 @@
     <a class="" href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_fileHelper">$fileHelper</a>
     <span>
                         &nbsp;: <a href="classes/PhpList-Core-Domain-Common-FileHelper.html"><abbr title="\PhpList\Core\Domain\Common\FileHelper">FileHelper</abbr></a>            </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -private">
+    <a class="" href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_linkBuilder">$linkBuilder</a>
+    <span>
+                        &nbsp;: <a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\AttachmentLinkBuilder">AttachmentLinkBuilder</abbr></a>            </span>
 </dt>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
@@ -291,57 +291,6 @@
             -private
                                                 -read-only                    "
 >
-    <h4 class="phpdocumentor-element__name" id="property_attachmentDownloadUrl">
-        $attachmentDownloadUrl
-        <a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_attachmentDownloadUrl" class="headerlink"><i class="fas fa-link"></i></a>
-
-        <span class="phpdocumentor-element__modifiers">
-                        <small class="phpdocumentor-element__modifier">read-only</small>                    </span>
-    </h4>
-    <aside class="phpdocumentor-element-found-in">
-    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentAdder.php"><a href="files/src-domain-messaging-service-attachmentadder.html"><abbr title="src/Domain/Messaging/Service/AttachmentAdder.php">AttachmentAdder.php</abbr></a></abbr>
-    :
-    <span class="phpdocumentor-element-found-in__line">26</span>
-
-    </aside>
-
-    
-    
-    <code class="phpdocumentor-code phpdocumentor-signature ">
-        <span class="phpdocumentor-signature__visibility">private</span>
-            <span class="phpdocumentor-signature__type">string</span>
-    <span class="phpdocumentor-signature__name">$attachmentDownloadUrl</span>
-    </code>
-
-    
-    
-    
-
-        
-            <section class="phpdocumentor-attributes">
-            <h5 class="phpdocumentor-elements__header" id="property_attachmentDownloadUrl_attributes">
-                Attributes <a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_attachmentDownloadUrl_attributes" class="headerlink"><i class="fas fa-link"></i></a>
-
-            </h5>
-                            <dl class="phpdocumentor-argument-list">
-    <dt class="phpdocumentor-argument-list__entry">
-        #[<abbr title="\Symfony\Component\DependencyInjection\Attribute\Autowire">Autowire</abbr>]
-    </dt>
-        <dd class="phpdocumentor-argument-list__entry">
-        &#039;%messaging.attachment.download_url%&#039;
-    </dd>
-    </dl>
-                    </section>
-        
-
-</article>
-                    <article
-        class="
-            phpdocumentor-element
-            -property
-            -private
-                                                -read-only                    "
->
     <h4 class="phpdocumentor-element__name" id="property_attachmentRepository">
         $attachmentRepository
         <a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_attachmentRepository" class="headerlink"><i class="fas fa-link"></i></a>
@@ -389,7 +338,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentAdder.php"><a href="files/src-domain-messaging-service-attachmentadder.html"><abbr title="src/Domain/Messaging/Service/AttachmentAdder.php">AttachmentAdder.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">28</span>
+    <span class="phpdocumentor-element-found-in__line">27</span>
 
     </aside>
 
@@ -504,6 +453,43 @@
             -private
                                                 -read-only                    "
 >
+    <h4 class="phpdocumentor-element__name" id="property_linkBuilder">
+        $linkBuilder
+        <a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_linkBuilder" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                        <small class="phpdocumentor-element__modifier">read-only</small>                    </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentAdder.php"><a href="files/src-domain-messaging-service-attachmentadder.html"><abbr title="src/Domain/Messaging/Service/AttachmentAdder.php">AttachmentAdder.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">26</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\AttachmentLinkBuilder">AttachmentLinkBuilder</abbr></a></span>
+    <span class="phpdocumentor-signature__name">$linkBuilder</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                -read-only                    "
+>
     <h4 class="phpdocumentor-element__name" id="property_onceCacheGuard">
         $onceCacheGuard
         <a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_onceCacheGuard" class="headerlink"><i class="fas fa-link"></i></a>
@@ -600,7 +586,7 @@
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Repository-AttachmentRepository.html"><abbr title="\PhpList\Core\Domain\Messaging\Repository\AttachmentRepository">AttachmentRepository</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$attachmentRepository</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><abbr title="\Symfony\Contracts\Translation\TranslatorInterface">TranslatorInterface</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$translator</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Configuration-Service-Manager-EventLogManager.html"><abbr title="\PhpList\Core\Domain\Configuration\Service\Manager\EventLogManager">EventLogManager</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$eventLogManager</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Common-OnceCacheGuard.html"><abbr title="\PhpList\Core\Domain\Common\OnceCacheGuard">OnceCacheGuard</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$onceCacheGuard</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Common-FileHelper.html"><abbr title="\PhpList\Core\Domain\Common\FileHelper">FileHelper</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$fileHelper</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$attachmentDownloadUrl</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$attachmentRepositoryPath</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">'/tmp'</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Repository-AttachmentRepository.html"><abbr title="\PhpList\Core\Domain\Messaging\Repository\AttachmentRepository">AttachmentRepository</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$attachmentRepository</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><abbr title="\Symfony\Contracts\Translation\TranslatorInterface">TranslatorInterface</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$translator</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Configuration-Service-Manager-EventLogManager.html"><abbr title="\PhpList\Core\Domain\Configuration\Service\Manager\EventLogManager">EventLogManager</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$eventLogManager</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Common-OnceCacheGuard.html"><abbr title="\PhpList\Core\Domain\Common\OnceCacheGuard">OnceCacheGuard</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$onceCacheGuard</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Common-FileHelper.html"><abbr title="\PhpList\Core\Domain\Common\FileHelper">FileHelper</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$fileHelper</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\AttachmentLinkBuilder">AttachmentLinkBuilder</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$linkBuilder</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$attachmentRepositoryPath</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">'/tmp'</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -644,8 +630,8 @@
                 
             </dd>
                     <dt class="phpdocumentor-argument-list__entry">
-                <span class="phpdocumentor-argument-list__argument__name">$attachmentDownloadUrl</span>
-                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                <span class="phpdocumentor-argument-list__argument__name">$linkBuilder</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\AttachmentLinkBuilder">AttachmentLinkBuilder</abbr></a></span>
                             </dt>
             <dd class="phpdocumentor-argument-list__definition">
                 
@@ -679,7 +665,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentAdder.php"><a href="files/src-domain-messaging-service-attachmentadder.html"><abbr title="src/Domain/Messaging/Service/AttachmentAdder.php">AttachmentAdder.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">33</span>
+    <span class="phpdocumentor-element-found-in__line">32</span>
 
     </aside>
 
@@ -748,7 +734,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentAdder.php"><a href="files/src-domain-messaging-service-attachmentadder.html"><abbr title="src/Domain/Messaging/Service/AttachmentAdder.php">AttachmentAdder.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">134</span>
+    <span class="phpdocumentor-element-found-in__line">132</span>
 
     </aside>
 
@@ -803,7 +789,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentAdder.php"><a href="files/src-domain-messaging-service-attachmentadder.html"><abbr title="src/Domain/Messaging/Service/AttachmentAdder.php">AttachmentAdder.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">178</span>
+    <span class="phpdocumentor-element-found-in__line">176</span>
 
     </aside>
 
@@ -868,7 +854,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentAdder.php"><a href="files/src-domain-messaging-service-attachmentadder.html"><abbr title="src/Domain/Messaging/Service/AttachmentAdder.php">AttachmentAdder.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">77</span>
+    <span class="phpdocumentor-element-found-in__line">75</span>
 
     </aside>
 
@@ -906,7 +892,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentAdder.php"><a href="files/src-domain-messaging-service-attachmentadder.html"><abbr title="src/Domain/Messaging/Service/AttachmentAdder.php">AttachmentAdder.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">199</span>
+    <span class="phpdocumentor-element-found-in__line">197</span>
 
     </aside>
 
@@ -964,7 +950,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentAdder.php"><a href="files/src-domain-messaging-service-attachmentadder.html"><abbr title="src/Domain/Messaging/Service/AttachmentAdder.php">AttachmentAdder.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">118</span>
+    <span class="phpdocumentor-element-found-in__line">116</span>
 
     </aside>
 
@@ -1026,7 +1012,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentAdder.php"><a href="files/src-domain-messaging-service-attachmentadder.html"><abbr title="src/Domain/Messaging/Service/AttachmentAdder.php">AttachmentAdder.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">152</span>
+    <span class="phpdocumentor-element-found-in__line">150</span>
 
     </aside>
 
@@ -1095,7 +1081,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentAdder.php"><a href="files/src-domain-messaging-service-attachmentadder.html"><abbr title="src/Domain/Messaging/Service/AttachmentAdder.php">AttachmentAdder.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">222</span>
+    <span class="phpdocumentor-element-found-in__line">220</span>
 
     </aside>
 
@@ -1153,7 +1139,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentAdder.php"><a href="files/src-domain-messaging-service-attachmentadder.html"><abbr title="src/Domain/Messaging/Service/AttachmentAdder.php">AttachmentAdder.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">96</span>
+    <span class="phpdocumentor-element-found-in__line">94</span>
 
     </aside>
 
@@ -1215,7 +1201,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentAdder.php"><a href="files/src-domain-messaging-service-attachmentadder.html"><abbr title="src/Domain/Messaging/Service/AttachmentAdder.php">AttachmentAdder.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">90</span>
+    <span class="phpdocumentor-element-found-in__line">88</span>
 
     </aside>
 
@@ -1267,11 +1253,11 @@
                             <li class="phpdocumentor-on-this-page-section__title">Properties</li>
                 <li>
                     <ul class="phpdocumentor-list -clean">
-                                                    <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_attachmentDownloadUrl">$attachmentDownloadUrl</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_attachmentRepository">$attachmentRepository</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_attachmentRepositoryPath">$attachmentRepositoryPath</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_eventLogManager">$eventLogManager</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_fileHelper">$fileHelper</a></li>
+                                                    <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_linkBuilder">$linkBuilder</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_onceCacheGuard">$onceCacheGuard</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_translator">$translator</a></li>
                                             </ul>

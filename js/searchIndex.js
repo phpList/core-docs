@@ -11916,10 +11916,10 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_fileHelper"
         },                {
-            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentAdder\u003A\u003A\u0024attachmentDownloadUrl",
-            "name": "attachmentDownloadUrl",
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentAdder\u003A\u003A\u0024linkBuilder",
+            "name": "linkBuilder",
             "summary": "",
-            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_attachmentDownloadUrl"
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentAdder.html#property_linkBuilder"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentAdder\u003A\u003A\u0024attachmentRepositoryPath",
             "name": "attachmentRepositoryPath",
@@ -11961,10 +11961,90 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadService.html#property_translator"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentDownloadService\u003A\u003A\u0024tokenService",
+            "name": "tokenService",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadService.html#property_tokenService"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentDownloadService\u003A\u003A\u0024attachmentRepositoryPath",
             "name": "attachmentRepositoryPath",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadService.html#property_attachmentRepositoryPath"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentDownloadTokenService",
+            "name": "AttachmentDownloadTokenService",
+            "summary": "Creates\u0020and\u0020verifies\u0020the\u0020\u0060uid\u0060\u0020of\u0020attachment\u0020download\u0020links.",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadTokenService.html"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentDownloadTokenService\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadTokenService.html#method___construct"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentDownloadTokenService\u003A\u003Acreate\u0028\u0029",
+            "name": "create",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadTokenService.html#method_create"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentDownloadTokenService\u003A\u003Averify\u0028\u0029",
+            "name": "verify",
+            "summary": "Returns\u0020the\u0020scope\u0020of\u0020a\u0020valid\u0020token\u0020for\u0020the\u0020attachment,\u0020or\u0020null\u0020when\u0020the\u0020token\u0020is\u0020malformed\u0020or\u0020forged.",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadTokenService.html#method_verify"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentDownloadTokenService\u003A\u003AisForwardScope\u0028\u0029",
+            "name": "isForwardScope",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadTokenService.html#method_isForwardScope"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentDownloadTokenService\u003A\u003Asign\u0028\u0029",
+            "name": "sign",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadTokenService.html#method_sign"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentDownloadTokenService\u003A\u003A\u0024secret",
+            "name": "secret",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadTokenService.html#property_secret"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentLinkBuilder",
+            "name": "AttachmentLinkBuilder",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentLinkBuilder\u003A\u003A__construct\u0028\u0029",
+            "name": "__construct",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#method___construct"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentLinkBuilder\u003A\u003Abuild\u0028\u0029",
+            "name": "build",
+            "summary": "Link\u0020to\u0020a\u0020text\u002Dformat\u0020attachment.\u0020When\u0020running\u0020in\u0020parallel\u0020with\u0020phplist3\u0020the\u0020link\u0020points\u0020to\u0020its\u0020dl.php\u0020with\u0020the\nsubscriber\u0027s\u0020uniqid,\u0020like\u0020phplist3\u0020does.\u0020phplist3\u0020cannot\u0020serve\u0020forwarded\u0020campaigns,\u0020so\u0020those\u0020always\u0020get\u0020our\u0020own\nsigned\u0020link,\u0020like\u0020all\u0020links\u0020when\u0020not\u0020running\u0020in\u0020parallel.",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#method_build"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentLinkBuilder\u003A\u003A\u0024tokenService",
+            "name": "tokenService",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_tokenService"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentLinkBuilder\u003A\u003A\u0024subscriberRepository",
+            "name": "subscriberRepository",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_subscriberRepository"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentLinkBuilder\u003A\u003A\u0024configProvider",
+            "name": "configProvider",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_configProvider"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentLinkBuilder\u003A\u003A\u0024parallelUseWithPhpList3",
+            "name": "parallelUseWithPhpList3",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_parallelUseWithPhpList3"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentLinkBuilder\u003A\u003A\u0024attachmentDownloadUrl",
+            "name": "attachmentDownloadUrl",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_attachmentDownloadUrl"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\BounceActionResolver",
             "name": "BounceActionResolver",
@@ -15056,6 +15136,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-Processor-MboxBounceProcessor.html#property_translator"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\Processor\\MboxBounceProcessor\u003A\u003A\u0024defaultMailbox",
+            "name": "defaultMailbox",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-Processor-MboxBounceProcessor.html#property_defaultMailbox"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\Processor\\PopBounceProcessor",
             "name": "PopBounceProcessor",
             "summary": "",
@@ -15580,6 +15665,11 @@ Search.appendIndex(
             "name": "purgeUnprocessed",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-WebklexBounceProcessingService.html#property_purgeUnprocessed"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\WebklexBounceProcessingService\u003A\u003A\u0024entityManager",
+            "name": "entityManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-WebklexBounceProcessingService.html#property_entityManager"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\WebklexImapClientFactory",
             "name": "WebklexImapClientFactory",
@@ -26961,6 +27051,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-ProcessBouncesCommandTest.html#method_setUp"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\ProcessBouncesCommandTest\u003A\u003AsendProcess\u0028\u0029",
+            "name": "sendProcess",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-ProcessBouncesCommandTest.html#method_sendProcess"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\ProcessBouncesCommandTest\u003A\u003AtestExecuteWhenLockNotAcquired\u0028\u0029",
             "name": "testExecuteWhenLockNotAcquired",
             "summary": "",
@@ -28046,6 +28141,31 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentAdderTest.html#method_testTextModePrependsNoticeAndLinks"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentAdderTest\u003A\u003AtextAttachment\u0028\u0029",
+            "name": "textAttachment",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentAdderTest.html#method_textAttachment"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentAdderTest\u003A\u003AtestForwardedTextLinkUsesPerAttachmentToken\u0028\u0029",
+            "name": "testForwardedTextLinkUsesPerAttachmentToken",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentAdderTest.html#method_testForwardedTextLinkUsesPerAttachmentToken"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentAdderTest\u003A\u003AtestParallelModeLinksToPhplist3DlPhp\u0028\u0029",
+            "name": "testParallelModeLinksToPhplist3DlPhp",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentAdderTest.html#method_testParallelModeLinksToPhplist3DlPhp"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentAdderTest\u003A\u003AtestParallelModeStillUsesOwnLinkForForwards\u0028\u0029",
+            "name": "testParallelModeStillUsesOwnLinkForForwards",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentAdderTest.html#method_testParallelModeStillUsesOwnLinkForForwards"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentAdderTest\u003A\u003Asubscriber\u0028\u0029",
+            "name": "subscriber",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentAdderTest.html#method_subscriber"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentAdderTest\u003A\u003AtestHtmlUsesRepositoryFileIfExists\u0028\u0029",
             "name": "testHtmlUsesRepositoryFileIfExists",
             "summary": "",
@@ -28086,6 +28206,16 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentAdderTest.html#property_fileHelper"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentAdderTest\u003A\u003A\u0024subscriberRepository",
+            "name": "subscriberRepository",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentAdderTest.html#property_subscriberRepository"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentAdderTest\u003A\u003A\u0024configProvider",
+            "name": "configProvider",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentAdderTest.html#property_configProvider"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentDownloadServiceTest",
             "name": "AttachmentDownloadServiceTest",
             "summary": "",
@@ -28100,6 +28230,41 @@ Search.appendIndex(
             "name": "tearDown",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_tearDown"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentDownloadServiceTest\u003A\u003AmakeService\u0028\u0029",
+            "name": "makeService",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_makeService"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentDownloadServiceTest\u003A\u003Atoken\u0028\u0029",
+            "name": "token",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_token"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentDownloadServiceTest\u003A\u003AattachmentWithFile\u0028\u0029",
+            "name": "attachmentWithFile",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_attachmentWithFile"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentDownloadServiceTest\u003A\u003AtestRejectsUidsThatAreNotASignedTokenForThisAttachment\u0028\u0029",
+            "name": "testRejectsUidsThatAreNotASignedTokenForThisAttachment",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testRejectsUidsThatAreNotASignedTokenForThisAttachment"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentDownloadServiceTest\u003A\u003ArejectedUidProvider\u0028\u0029",
+            "name": "rejectedUidProvider",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_rejectedUidProvider"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentDownloadServiceTest\u003A\u003AtestForwardTokenWorksForItsAttachmentOnly\u0028\u0029",
+            "name": "testForwardTokenWorksForItsAttachmentOnly",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testForwardTokenWorksForItsAttachmentOnly"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentDownloadServiceTest\u003A\u003AtestRejectsValidTokenOfUnknownSubscriber\u0028\u0029",
+            "name": "testRejectsValidTokenOfUnknownSubscriber",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#method_testRejectsValidTokenOfUnknownSubscriber"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentDownloadServiceTest\u003A\u003AtestThrowsWhenFilenameIsEmpty\u0028\u0029",
             "name": "testThrowsWhenFilenameIsEmpty",
@@ -28125,6 +28290,21 @@ Search.appendIndex(
             "name": "tempDir",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadServiceTest.html#property_tempDir"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentDownloadTokenServiceTest",
+            "name": "AttachmentDownloadTokenServiceTest",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadTokenServiceTest.html"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentDownloadTokenServiceTest\u003A\u003AtestRoundTrip\u0028\u0029",
+            "name": "testRoundTrip",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadTokenServiceTest.html#method_testRoundTrip"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentDownloadTokenServiceTest\u003A\u003AtestRejectsOtherAttachmentTamperingAndMalformedTokens\u0028\u0029",
+            "name": "testRejectsOtherAttachmentTamperingAndMalformedTokens",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentDownloadTokenServiceTest.html#method_testRejectsOtherAttachmentTamperingAndMalformedTokens"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\BounceActionResolverTest",
             "name": "BounceActionResolverTest",
@@ -30181,6 +30361,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Manager-BounceManagerTest.html#method_testDeleteDelegatesToRepository"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Manager\\BounceManagerTest\u003A\u003AtestDeleteAlsoRemovesRowsPointingAtTheBounce\u0028\u0029",
+            "name": "testDeleteAlsoRemovesRowsPointingAtTheBounce",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Manager-BounceManagerTest.html#method_testDeleteAlsoRemovesRowsPointingAtTheBounce"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Manager\\BounceManagerTest\u003A\u003AtestGetAllReturnsArray\u0028\u0029",
             "name": "testGetAllReturnsArray",
             "summary": "",
@@ -31236,6 +31421,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Processor-MboxBounceProcessorTest.html#method_testProcessSuccess"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Processor\\MboxBounceProcessorTest\u003A\u003AtestProcessFallsBackToConfiguredMailbox\u0028\u0029",
+            "name": "testProcessFallsBackToConfiguredMailbox",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Processor-MboxBounceProcessorTest.html#method_testProcessFallsBackToConfiguredMailbox"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Processor\\MboxBounceProcessorTest\u003A\u003A\u0024service",
             "name": "service",
             "summary": "",
@@ -31270,6 +31460,11 @@ Search.appendIndex(
             "name": "testProcessWithMultipleMailboxesAndDefaults",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Processor-PopBounceProcessorTest.html#method_testProcessWithMultipleMailboxesAndDefaults"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Processor\\PopBounceProcessorTest\u003A\u003AtestPortMayCarryConnectionFlags\u0028\u0029",
+            "name": "testPortMayCarryConnectionFlags",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Processor-PopBounceProcessorTest.html#method_testPortMayCarryConnectionFlags"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Processor\\PopBounceProcessorTest\u003A\u003A\u0024service",
             "name": "service",
@@ -31415,6 +31610,51 @@ Search.appendIndex(
             "name": "ispProvider",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SendRateLimiterTest.html#property_ispProvider"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest",
+            "name": "SubscriberBlacklistServiceTest",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003AsetUp\u0028\u0029",
+            "name": "setUp",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#method_setUp"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003AtestBlacklistWithoutRequestStillWritesHistoryAndSetsFlag\u0028\u0029",
+            "name": "testBlacklistWithoutRequestStillWritesHistoryAndSetsFlag",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#method_testBlacklistWithoutRequestStillWritesHistoryAndSetsFlag"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003AtestBlacklistRecordsRequestAddressWhenThereIsARequest\u0028\u0029",
+            "name": "testBlacklistRecordsRequestAddressWhenThereIsARequest",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#method_testBlacklistRecordsRequestAddressWhenThereIsARequest"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003A\u0024entityManager",
+            "name": "entityManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#property_entityManager"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003A\u0024blacklistManager",
+            "name": "blacklistManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#property_blacklistManager"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003A\u0024historyManager",
+            "name": "historyManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#property_historyManager"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003A\u0024requestStack",
+            "name": "requestStack",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#property_requestStack"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SubscriberBlacklistServiceTest\u003A\u003A\u0024subject",
+            "name": "subject",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-SubscriberBlacklistServiceTest.html#property_subject"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\SystemMailConstructorTest",
             "name": "SystemMailConstructorTest",
