@@ -255,6 +255,22 @@
                                 &nbsp;: <a href="classes/PhpList-Core-Domain-Messaging-Service-Processor-BounceProtocolProcessor.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\Processor\BounceProtocolProcessor">BounceProtocolProcessor</abbr></a>|null    </span>
 </dt>
 
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/PhpList-Core-Domain-Messaging-Command-ProcessBouncesCommand.html#method_renewLock">renewLock()</a>
+    <span>
+                                &nbsp;: bool    </span>
+</dt>
+<dd>Refreshes the lock&#039;s stale-detection timestamp between phases so a healthy run is not taken over by another
+process. Returns false when the lock was lost (killed by --force or declared stale), so processing must stop.</dd>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -private">
+    <a class="" href="classes/PhpList-Core-Domain-Messaging-Command-ProcessBouncesCommand.html#method_runPhases">runPhases()</a>
+    <span>
+                                &nbsp;: string|null    </span>
+</dt>
+<dd>Runs the processing phases, renewing the lock after each of them. Returns the download report, or null when
+the lock was lost and processing was stopped.</dd>
+
     </dl>
 
 
@@ -768,7 +784,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Command/ProcessBouncesCommand.php"><a href="files/src-domain-messaging-command-processbouncescommand.html"><abbr title="src/Domain/Messaging/Command/ProcessBouncesCommand.php">ProcessBouncesCommand.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">127</span>
+    <span class="phpdocumentor-element-found-in__line">181</span>
 
     </aside>
 
@@ -799,6 +815,136 @@
             <section>
         <h5 class="phpdocumentor-return-value__heading">Return values</h5>
         <span class="phpdocumentor-signature__response_type"><a href="classes/PhpList-Core-Domain-Messaging-Service-Processor-BounceProtocolProcessor.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\Processor\BounceProtocolProcessor">BounceProtocolProcessor</abbr></a>|null</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_renewLock">
+        renewLock()
+        <a href="classes/PhpList-Core-Domain-Messaging-Command-ProcessBouncesCommand.html#method_renewLock" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Command/ProcessBouncesCommand.php"><a href="files/src-domain-messaging-command-processbouncescommand.html"><abbr title="src/Domain/Messaging/Command/ProcessBouncesCommand.php">ProcessBouncesCommand.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">166</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Refreshes the lock&#039;s stale-detection timestamp between phases so a healthy run is not taken over by another
+process. Returns false when the lock was lost (killed by --force or declared stale), so processing must stop.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">renewLock</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$lock</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><abbr title="\Symfony\Component\Console\Style\SymfonyStyle">SymfonyStyle</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$inputOutput</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">bool</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+        <section class="phpdocumentor-description"><p>A lost lock is checked before renewing, because renewing would revive a dead lock row.</p>
+</section>
+
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$lock</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$inputOutput</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><abbr title="\Symfony\Component\Console\Style\SymfonyStyle">SymfonyStyle</abbr></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">bool</span>
+            </section>
+
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -private
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_runPhases">
+        runPhases()
+        <a href="classes/PhpList-Core-Domain-Messaging-Command-ProcessBouncesCommand.html#method_runPhases" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Command/ProcessBouncesCommand.php"><a href="files/src-domain-messaging-command-processbouncescommand.html"><abbr title="src/Domain/Messaging/Command/ProcessBouncesCommand.php">ProcessBouncesCommand.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">129</span>
+
+    </aside>
+
+        <p class="phpdocumentor-summary">Runs the processing phases, renewing the lock after each of them. Returns the download report, or null when
+the lock was lost and processing was stopped.</p>
+
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">private</span>
+                    <span class="phpdocumentor-signature__name">runPhases</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-Processor-BounceProtocolProcessor.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\Processor\BounceProtocolProcessor">BounceProtocolProcessor</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$processor</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><abbr title="\Symfony\Component\Console\Input\InputInterface">InputInterface</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$input</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><abbr title="\Symfony\Component\Console\Style\SymfonyStyle">SymfonyStyle</abbr>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$inputOutput</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">int&nbsp;</span><span class="phpdocumentor-signature__argument__name">$lock</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">string|null</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+        <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
+    <dl class="phpdocumentor-argument-list">
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$processor</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-Processor-BounceProtocolProcessor.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\Processor\BounceProtocolProcessor">BounceProtocolProcessor</abbr></a></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$input</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><abbr title="\Symfony\Component\Console\Input\InputInterface">InputInterface</abbr></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$inputOutput</span>
+                : <span class="phpdocumentor-argument-list__argument__type"><abbr title="\Symfony\Component\Console\Style\SymfonyStyle">SymfonyStyle</abbr></span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$lock</span>
+                : <span class="phpdocumentor-argument-list__argument__type">int</span>
+                            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
+            </dl>
+
+    
+
+        
+    
+            <section>
+        <h5 class="phpdocumentor-return-value__heading">Return values</h5>
+        <span class="phpdocumentor-signature__response_type">string|null</span>
             </section>
 
 </article>
@@ -842,6 +988,8 @@
                                             <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Command-ProcessBouncesCommand.html#method_configure">configure()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Command-ProcessBouncesCommand.html#method_execute">execute()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Command-ProcessBouncesCommand.html#method_findProcessorFor">findProcessorFor()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Command-ProcessBouncesCommand.html#method_renewLock">renewLock()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Command-ProcessBouncesCommand.html#method_runPhases">runPhases()</a></li>
                                     </ul>
             </li>
                     </ul>

@@ -129,7 +129,7 @@
         <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">15</span>
+    <span class="phpdocumentor-element-found-in__line">18</span>
 
     </aside>
 
@@ -161,6 +161,18 @@
 </h4>
 <dl class="phpdocumentor-table-of-contents">
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_entityManager">$entityManager</a>
+    <span>
+                        &nbsp;: <abbr title="\Doctrine\ORM\EntityManagerInterface">EntityManagerInterface</abbr>|<abbr title="\PHPUnit\Framework\MockObject\MockObject">MockObject</abbr>            </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -private">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_lockFactory">$lockFactory</a>
+    <span>
+                        &nbsp;: <abbr title="\Symfony\Component\Lock\LockFactory">LockFactory</abbr>|<abbr title="\PHPUnit\Framework\MockObject\MockObject">MockObject</abbr>            </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -private">
     <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_logger">$logger</a>
     <span>
                         &nbsp;: <abbr title="\Psr\Log\LoggerInterface">LoggerInterface</abbr>|<abbr title="\PHPUnit\Framework\MockObject\MockObject">MockObject</abbr>            </span>
@@ -176,6 +188,12 @@
     <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_repo">$repo</a>
     <span>
                         &nbsp;: <a href="classes/PhpList-Core-Domain-Messaging-Repository-SendProcessRepository.html"><abbr title="\PhpList\Core\Domain\Messaging\Repository\SendProcessRepository">SendProcessRepository</abbr></a>|<abbr title="\PHPUnit\Framework\MockObject\MockObject">MockObject</abbr>            </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -private">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_reservation">$reservation</a>
+    <span>
+                        &nbsp;: <abbr title="\Symfony\Component\Lock\SharedLockInterface">SharedLockInterface</abbr>|<abbr title="\PHPUnit\Framework\MockObject\MockObject">MockObject</abbr>            </span>
 </dt>
 
     </dl>
@@ -210,6 +228,18 @@
                                 &nbsp;: void    </span>
 </dt>
 
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_testReservationCoversCountCreateAndFlushAndIsReleased">testReservationCoversCountCreateAndFlushAndIsReleased()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -method -public">
+    <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_testReservationIsReleasedWhenAtMaxInCli">testReservationIsReleasedWhenAtMaxInCli()</a>
+    <span>
+                                &nbsp;: void    </span>
+</dt>
+
             <dt class="phpdocumentor-table-of-contents__entry -method -protected">
     <a class="" href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_setUp">setUp()</a>
     <span>
@@ -236,6 +266,80 @@
             -private
                                                                     "
 >
+    <h4 class="phpdocumentor-element__name" id="property_entityManager">
+        $entityManager
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_entityManager" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">24</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type"><abbr title="\Doctrine\ORM\EntityManagerInterface">EntityManagerInterface</abbr>|<abbr title="\PHPUnit\Framework\MockObject\MockObject">MockObject</abbr></span>
+    <span class="phpdocumentor-signature__name">$entityManager</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_lockFactory">
+        $lockFactory
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_lockFactory" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">23</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type"><abbr title="\Symfony\Component\Lock\LockFactory">LockFactory</abbr>|<abbr title="\PHPUnit\Framework\MockObject\MockObject">MockObject</abbr></span>
+    <span class="phpdocumentor-signature__name">$lockFactory</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                                    "
+>
     <h4 class="phpdocumentor-element__name" id="property_logger">
         $logger
         <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_logger" class="headerlink"><i class="fas fa-link"></i></a>
@@ -246,7 +350,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">19</span>
+    <span class="phpdocumentor-element-found-in__line">22</span>
 
     </aside>
 
@@ -283,7 +387,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">18</span>
+    <span class="phpdocumentor-element-found-in__line">21</span>
 
     </aside>
 
@@ -320,7 +424,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">17</span>
+    <span class="phpdocumentor-element-found-in__line">20</span>
 
     </aside>
 
@@ -330,6 +434,43 @@
         <span class="phpdocumentor-signature__visibility">private</span>
             <span class="phpdocumentor-signature__type"><a href="classes/PhpList-Core-Domain-Messaging-Repository-SendProcessRepository.html"><abbr title="\PhpList\Core\Domain\Messaging\Repository\SendProcessRepository">SendProcessRepository</abbr></a>|<abbr title="\PHPUnit\Framework\MockObject\MockObject">MockObject</abbr></span>
     <span class="phpdocumentor-signature__name">$repo</span>
+    </code>
+
+    
+    
+    
+
+        
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                                    "
+>
+    <h4 class="phpdocumentor-element__name" id="property_reservation">
+        $reservation
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_reservation" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                                            </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">25</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type"><abbr title="\Symfony\Component\Lock\SharedLockInterface">SharedLockInterface</abbr>|<abbr title="\PHPUnit\Framework\MockObject\MockObject">MockObject</abbr></span>
+    <span class="phpdocumentor-signature__name">$reservation</span>
     </code>
 
     
@@ -362,7 +503,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">28</span>
+    <span class="phpdocumentor-element-found-in__line">38</span>
 
     </aside>
 
@@ -396,7 +537,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">45</span>
+    <span class="phpdocumentor-element-found-in__line">127</span>
 
     </aside>
 
@@ -430,7 +571,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">57</span>
+    <span class="phpdocumentor-element-found-in__line">148</span>
 
     </aside>
 
@@ -464,7 +605,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">75</span>
+    <span class="phpdocumentor-element-found-in__line">175</span>
 
     </aside>
 
@@ -472,6 +613,74 @@
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
                     <span class="phpdocumentor-signature__name">testKeepCheckReleaseDelegatesToRepo</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_testReservationCoversCountCreateAndFlushAndIsReleased">
+        testReservationCoversCountCreateAndFlushAndIsReleased()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_testReservationCoversCountCreateAndFlushAndIsReleased" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">64</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">testReservationCoversCountCreateAndFlushAndIsReleased</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
+
+    <div class="phpdocumentor-label-line">
+        </div>
+    
+    
+    
+    
+
+        
+    
+    
+</article>
+                    <article
+        class="phpdocumentor-element
+            -method
+            -public
+                                                        "
+>
+    <h4 class="phpdocumentor-element__name" id="method_testReservationIsReleasedWhenAtMaxInCli">
+        testReservationIsReleasedWhenAtMaxInCli()
+        <a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_testReservationIsReleasedWhenAtMaxInCli" class="headerlink"><i class="fas fa-link"></i></a>
+
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">108</span>
+
+    </aside>
+
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+    <span class="phpdocumentor-signature__visibility">public</span>
+                    <span class="phpdocumentor-signature__name">testReservationIsReleasedWhenAtMaxInCli</span><span>(</span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -498,7 +707,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php"><a href="files/tests-unit-domain-messaging-service-lockservicetest.html"><abbr title="tests/Unit/Domain/Messaging/Service/LockServiceTest.php">LockServiceTest.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">21</span>
+    <span class="phpdocumentor-element-found-in__line">27</span>
 
     </aside>
 
@@ -540,9 +749,12 @@
                             <li class="phpdocumentor-on-this-page-section__title">Properties</li>
                 <li>
                     <ul class="phpdocumentor-list -clean">
+                                                    <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_entityManager">$entityManager</a></li>
+                                                    <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_lockFactory">$lockFactory</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_logger">$logger</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_manager">$manager</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_repo">$repo</a></li>
+                                                    <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_reservation">$reservation</a></li>
                                             </ul>
                 </li>
             
@@ -553,6 +765,8 @@
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_testAcquirePageLockReturnsNullWhenAtMaxInCli">testAcquirePageLockReturnsNullWhenAtMaxInCli()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_testAcquirePageLockStealsStale">testAcquirePageLockStealsStale()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_testKeepCheckReleaseDelegatesToRepo">testKeepCheckReleaseDelegatesToRepo()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_testReservationCoversCountCreateAndFlushAndIsReleased">testReservationCoversCountCreateAndFlushAndIsReleased()</a></li>
+                                            <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_testReservationIsReleasedWhenAtMaxInCli">testReservationIsReleasedWhenAtMaxInCli()</a></li>
                                             <li class=""><a href="classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_setUp">setUp()</a></li>
                                     </ul>
             </li>

@@ -7051,6 +7051,16 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Command-ProcessBouncesCommand.html#method_execute"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Command\\ProcessBouncesCommand\u003A\u003ArunPhases\u0028\u0029",
+            "name": "runPhases",
+            "summary": "Runs\u0020the\u0020processing\u0020phases,\u0020renewing\u0020the\u0020lock\u0020after\u0020each\u0020of\u0020them.\u0020Returns\u0020the\u0020download\u0020report,\u0020or\u0020null\u0020when\nthe\u0020lock\u0020was\u0020lost\u0020and\u0020processing\u0020was\u0020stopped.",
+            "url": "classes/PhpList-Core-Domain-Messaging-Command-ProcessBouncesCommand.html#method_runPhases"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Command\\ProcessBouncesCommand\u003A\u003ArenewLock\u0028\u0029",
+            "name": "renewLock",
+            "summary": "Refreshes\u0020the\u0020lock\u0027s\u0020stale\u002Ddetection\u0020timestamp\u0020between\u0020phases\u0020so\u0020a\u0020healthy\u0020run\u0020is\u0020not\u0020taken\u0020over\u0020by\u0020another\nprocess.\u0020Returns\u0020false\u0020when\u0020the\u0020lock\u0020was\u0020lost\u0020\u0028killed\u0020by\u0020\u002D\u002Dforce\u0020or\u0020declared\u0020stale\u0029,\u0020so\u0020processing\u0020must\u0020stop.",
+            "url": "classes/PhpList-Core-Domain-Messaging-Command-ProcessBouncesCommand.html#method_renewLock"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Command\\ProcessBouncesCommand\u003A\u003AfindProcessorFor\u0028\u0029",
             "name": "findProcessorFor",
             "summary": "",
@@ -13710,6 +13720,16 @@ Search.appendIndex(
             "name": "logger",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-LockService.html#property_logger"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\LockService\u003A\u003A\u0024lockFactory",
+            "name": "lockFactory",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-LockService.html#property_lockFactory"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\LockService\u003A\u003A\u0024entityManager",
+            "name": "entityManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-LockService.html#property_entityManager"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\LockService\u003A\u003A\u0024staleAfterSeconds",
             "name": "staleAfterSeconds",
@@ -27066,6 +27086,11 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-ProcessBouncesCommandTest.html#method_testExecuteWhenLockNotAcquired"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\ProcessBouncesCommandTest\u003A\u003AtestProcessingStopsWhenLockIsLost\u0028\u0029",
+            "name": "testProcessingStopsWhenLockIsLost",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-ProcessBouncesCommandTest.html#method_testProcessingStopsWhenLockIsLost"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\ProcessBouncesCommandTest\u003A\u003AtestExecuteWithUnsupportedProtocol\u0028\u0029",
             "name": "testExecuteWithUnsupportedProtocol",
             "summary": "",
@@ -27100,6 +27125,11 @@ Search.appendIndex(
             "name": "testEntityManagerIsFlushedAfterLockAcquireAttempt",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-ProcessBouncesCommandTest.html#method_testEntityManagerIsFlushedAfterLockAcquireAttempt"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\ProcessBouncesCommandTest\u003A\u003AtestEntityManagerIsFlushedAfterConsecutiveBounceHandler\u0028\u0029",
+            "name": "testEntityManagerIsFlushedAfterConsecutiveBounceHandler",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-ProcessBouncesCommandTest.html#method_testEntityManagerIsFlushedAfterConsecutiveBounceHandler"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\ProcessBouncesCommandTest\u003A\u003A\u0024lockService",
             "name": "lockService",
@@ -27145,6 +27175,11 @@ Search.appendIndex(
             "name": "entityManager",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-ProcessBouncesCommandTest.html#property_entityManager"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\ProcessBouncesCommandTest\u003A\u003A\u0024lockAlive",
+            "name": "lockAlive",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Command-ProcessBouncesCommandTest.html#property_lockAlive"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Command\\ProcessQueueCommandTest",
             "name": "ProcessQueueCommandTest",
@@ -30261,6 +30296,16 @@ Search.appendIndex(
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_testAcquirePageLockCreatesProcessWhenBelowMax"
         },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\LockServiceTest\u003A\u003AtestReservationCoversCountCreateAndFlushAndIsReleased\u0028\u0029",
+            "name": "testReservationCoversCountCreateAndFlushAndIsReleased",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_testReservationCoversCountCreateAndFlushAndIsReleased"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\LockServiceTest\u003A\u003AtestReservationIsReleasedWhenAtMaxInCli\u0028\u0029",
+            "name": "testReservationIsReleasedWhenAtMaxInCli",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#method_testReservationIsReleasedWhenAtMaxInCli"
+        },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\LockServiceTest\u003A\u003AtestAcquirePageLockReturnsNullWhenAtMaxInCli\u0028\u0029",
             "name": "testAcquirePageLockReturnsNullWhenAtMaxInCli",
             "summary": "",
@@ -30290,6 +30335,21 @@ Search.appendIndex(
             "name": "logger",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_logger"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\LockServiceTest\u003A\u003A\u0024lockFactory",
+            "name": "lockFactory",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_lockFactory"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\LockServiceTest\u003A\u003A\u0024entityManager",
+            "name": "entityManager",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_entityManager"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\LockServiceTest\u003A\u003A\u0024reservation",
+            "name": "reservation",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-LockServiceTest.html#property_reservation"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\MailSizeCheckerTest",
             "name": "MailSizeCheckerTest",
