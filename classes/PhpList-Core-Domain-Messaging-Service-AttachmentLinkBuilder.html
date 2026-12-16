@@ -174,6 +174,12 @@
 </dt>
 
             <dt class="phpdocumentor-table-of-contents__entry -property -private">
+    <a class="" href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_publicSchema">$publicSchema</a>
+    <span>
+                        &nbsp;: string            </span>
+</dt>
+
+            <dt class="phpdocumentor-table-of-contents__entry -property -private">
     <a class="" href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_subscriberRepository">$subscriberRepository</a>
     <span>
                         &nbsp;: <a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html"><abbr title="\PhpList\Core\Domain\Subscription\Repository\SubscriberRepository">SubscriberRepository</abbr></a>            </span>
@@ -367,6 +373,57 @@ signed link, like all links when not running in parallel.</dd>
             -private
                                                 -read-only                    "
 >
+    <h4 class="phpdocumentor-element__name" id="property_publicSchema">
+        $publicSchema
+        <a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_publicSchema" class="headerlink"><i class="fas fa-link"></i></a>
+
+        <span class="phpdocumentor-element__modifiers">
+                        <small class="phpdocumentor-element__modifier">read-only</small>                    </span>
+    </h4>
+    <aside class="phpdocumentor-element-found-in">
+    <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentLinkBuilder.php"><a href="files/src-domain-messaging-service-attachmentlinkbuilder.html"><abbr title="src/Domain/Messaging/Service/AttachmentLinkBuilder.php">AttachmentLinkBuilder.php</abbr></a></abbr>
+    :
+    <span class="phpdocumentor-element-found-in__line">24</span>
+
+    </aside>
+
+    
+    
+    <code class="phpdocumentor-code phpdocumentor-signature ">
+        <span class="phpdocumentor-signature__visibility">private</span>
+            <span class="phpdocumentor-signature__type">string</span>
+    <span class="phpdocumentor-signature__name">$publicSchema</span>
+     = <span class="phpdocumentor-signature__default-value">&#039;https&#039;</span></code>
+
+    
+    
+    
+
+        
+            <section class="phpdocumentor-attributes">
+            <h5 class="phpdocumentor-elements__header" id="property_publicSchema_attributes">
+                Attributes <a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_publicSchema_attributes" class="headerlink"><i class="fas fa-link"></i></a>
+
+            </h5>
+                            <dl class="phpdocumentor-argument-list">
+    <dt class="phpdocumentor-argument-list__entry">
+        #[<abbr title="\Symfony\Component\DependencyInjection\Attribute\Autowire">Autowire</abbr>]
+    </dt>
+        <dd class="phpdocumentor-argument-list__entry">
+        &#039;%app.public_schema%&#039;
+    </dd>
+    </dl>
+                    </section>
+        
+
+</article>
+                    <article
+        class="
+            phpdocumentor-element
+            -property
+            -private
+                                                -read-only                    "
+>
     <h4 class="phpdocumentor-element__name" id="property_subscriberRepository">
         $subscriberRepository
         <a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_subscriberRepository" class="headerlink"><i class="fas fa-link"></i></a>
@@ -463,7 +520,7 @@ signed link, like all links when not running in parallel.</dd>
     
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">public</span>
-                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadTokenService.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\AttachmentDownloadTokenService">AttachmentDownloadTokenService</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$tokenService</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html"><abbr title="\PhpList\Core\Domain\Subscription\Repository\SubscriberRepository">SubscriberRepository</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$subscriberRepository</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Configuration-Service-Provider-ConfigProvider.html"><abbr title="\PhpList\Core\Domain\Configuration\Service\Provider\ConfigProvider">ConfigProvider</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$configProvider</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$parallelUseWithPhpList3</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$attachmentDownloadUrl</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
+                    <span class="phpdocumentor-signature__name">__construct</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadTokenService.html"><abbr title="\PhpList\Core\Domain\Messaging\Service\AttachmentDownloadTokenService">AttachmentDownloadTokenService</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$tokenService</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Subscription-Repository-SubscriberRepository.html"><abbr title="\PhpList\Core\Domain\Subscription\Repository\SubscriberRepository">SubscriberRepository</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$subscriberRepository</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Configuration-Service-Provider-ConfigProvider.html"><abbr title="\PhpList\Core\Domain\Configuration\Service\Provider\ConfigProvider">ConfigProvider</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$configProvider</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">bool&nbsp;</span><span class="phpdocumentor-signature__argument__name">$parallelUseWithPhpList3</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$attachmentDownloadUrl</span></span><span class="phpdocumentor-signature__argument"><span>[</span><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$publicSchema</span><span> = </span><span class="phpdocumentor-signature__argument__default-value">'https'</span><span> ]</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">mixed</span></code>
 
     <div class="phpdocumentor-label-line">
         </div>
@@ -506,6 +563,13 @@ signed link, like all links when not running in parallel.</dd>
             <dd class="phpdocumentor-argument-list__definition">
                 
             </dd>
+                    <dt class="phpdocumentor-argument-list__entry">
+                <span class="phpdocumentor-argument-list__argument__name">$publicSchema</span>
+                : <span class="phpdocumentor-argument-list__argument__type">string</span>
+                 = <span class="phpdocumentor-argument-list__argument__default-value">'https'</span>            </dt>
+            <dd class="phpdocumentor-argument-list__definition">
+                
+            </dd>
             </dl>
 
     
@@ -528,7 +592,7 @@ signed link, like all links when not running in parallel.</dd>
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentLinkBuilder.php"><a href="files/src-domain-messaging-service-attachmentlinkbuilder.html"><abbr title="src/Domain/Messaging/Service/AttachmentLinkBuilder.php">AttachmentLinkBuilder.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">32</span>
+    <span class="phpdocumentor-element-found-in__line">34</span>
 
     </aside>
 
@@ -604,6 +668,7 @@ signed link, like all links when not running in parallel.</p>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_attachmentDownloadUrl">$attachmentDownloadUrl</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_configProvider">$configProvider</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_parallelUseWithPhpList3">$parallelUseWithPhpList3</a></li>
+                                                    <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_publicSchema">$publicSchema</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_subscriberRepository">$subscriberRepository</a></li>
                                                     <li class=""><a href="classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_tokenService">$tokenService</a></li>
                                             </ul>

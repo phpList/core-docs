@@ -11943,7 +11943,7 @@ Search.appendIndex(
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentDownloadService\u003A\u003AvalidateUid\u0028\u0029",
             "name": "validateUid",
-            "summary": "",
+            "summary": "Only\u0020signed\u0020tokens\u0020\u0028see\u0020AttachmentDownloadTokenService\u0029\u0020are\u0020accepted.",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentDownloadService.html#method_validateUid"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentDownloadService\u003A\u003AvalidateFilePath\u0028\u0029",
@@ -12045,6 +12045,11 @@ Search.appendIndex(
             "name": "attachmentDownloadUrl",
             "summary": "",
             "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_attachmentDownloadUrl"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\AttachmentLinkBuilder\u003A\u003A\u0024publicSchema",
+            "name": "publicSchema",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Service-AttachmentLinkBuilder.html#property_publicSchema"
         },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Service\\BounceActionResolver",
             "name": "BounceActionResolver",
@@ -28150,6 +28155,11 @@ Search.appendIndex(
             "name": "testForwardedTextLinkUsesPerAttachmentToken",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentAdderTest.html#method_testForwardedTextLinkUsesPerAttachmentToken"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentAdderTest\u003A\u003AtestParallelModeUsesConfiguredPublicSchema\u0028\u0029",
+            "name": "testParallelModeUsesConfiguredPublicSchema",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-AttachmentAdderTest.html#method_testParallelModeUsesConfiguredPublicSchema"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\AttachmentAdderTest\u003A\u003AtestParallelModeLinksToPhplist3DlPhp\u0028\u0029",
             "name": "testParallelModeLinksToPhplist3DlPhp",

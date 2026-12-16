@@ -210,6 +210,7 @@
     <span>
                                 &nbsp;: void    </span>
 </dt>
+<dd>Only signed tokens (see AttachmentDownloadTokenService) are accepted.</dd>
 
     </dl>
 
@@ -528,7 +529,7 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentDownloadService.php"><a href="files/src-domain-messaging-service-attachmentdownloadservice.html"><abbr title="src/Domain/Messaging/Service/AttachmentDownloadService.php">AttachmentDownloadService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">76</span>
+    <span class="phpdocumentor-element-found-in__line">83</span>
 
     </aside>
 
@@ -583,11 +584,12 @@
     <aside class="phpdocumentor-element-found-in">
     <abbr class="phpdocumentor-element-found-in__file" title="src/Domain/Messaging/Service/AttachmentDownloadService.php"><a href="files/src-domain-messaging-service-attachmentdownloadservice.html"><abbr title="src/Domain/Messaging/Service/AttachmentDownloadService.php">AttachmentDownloadService.php</abbr></a></abbr>
     :
-    <span class="phpdocumentor-element-found-in__line">60</span>
+    <span class="phpdocumentor-element-found-in__line">67</span>
 
     </aside>
 
-    
+        <p class="phpdocumentor-summary">Only signed tokens (see AttachmentDownloadTokenService) are accepted.</p>
+
     <code class="phpdocumentor-code phpdocumentor-signature ">
     <span class="phpdocumentor-signature__visibility">private</span>
                     <span class="phpdocumentor-signature__name">validateUid</span><span>(</span><span class="phpdocumentor-signature__argument"><span class="phpdocumentor-signature__argument__type"><a href="classes/PhpList-Core-Domain-Messaging-Model-Attachment.html"><abbr title="\PhpList\Core\Domain\Messaging\Model\Attachment">Attachment</abbr></a>&nbsp;</span><span class="phpdocumentor-signature__argument__name">$attachment</span></span><span class="phpdocumentor-signature__argument"><span>, </span><span class="phpdocumentor-signature__argument__type">string&nbsp;</span><span class="phpdocumentor-signature__argument__name">$uid</span></span><span>)</span><span> : </span><span class="phpdocumentor-signature__response_type">void</span></code>
@@ -595,7 +597,11 @@
     <div class="phpdocumentor-label-line">
         </div>
     
-    
+        <section class="phpdocumentor-description"><p>Intentional compatibility break: links in campaigns sent before signed tokens were introduced carry the raw
+subscriber email or the literal <code class="prettyprint">forwarded</code> as <code class="prettyprint">uid</code>. They are rejected on purpose, because accepting them
+would let anyone who knows an email address (or guesses <code class="prettyprint">forwarded</code>) download the attachment.</p>
+</section>
+
         <h5 class="phpdocumentor-argument-list__heading">Parameters</h5>
     <dl class="phpdocumentor-argument-list">
                     <dt class="phpdocumentor-argument-list__entry">
