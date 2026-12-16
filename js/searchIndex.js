@@ -11166,6 +11166,11 @@ Search.appendIndex(
             "summary": "Base\u0020class\u0020for\u0020repositories.",
             "url": "classes/PhpList-Core-Domain-Messaging-Repository-BounceRegexBounceRepository.html"
         },                {
+            "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Repository\\BounceRegexBounceRepository\u003A\u003AfindRelation\u0028\u0029",
+            "name": "findRelation",
+            "summary": "",
+            "url": "classes/PhpList-Core-Domain-Messaging-Repository-BounceRegexBounceRepository.html#method_findRelation"
+        },                {
             "fqsen": "\\PhpList\\Core\\Domain\\Messaging\\Repository\\BounceRegexRepository",
             "name": "BounceRegexRepository",
             "summary": "Base\u0020class\u0020for\u0020repositories.",
@@ -30595,6 +30600,11 @@ Search.appendIndex(
             "name": "testLinkRuleToBounceCreatesRelationAndSaves",
             "summary": "",
             "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Manager-BounceRuleManagerTest.html#method_testLinkRuleToBounceCreatesRelationAndSaves"
+        },                {
+            "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Manager\\BounceRuleManagerTest\u003A\u003AtestLinkRuleToBounceReusesExistingRelation\u0028\u0029",
+            "name": "testLinkRuleToBounceReusesExistingRelation",
+            "summary": "",
+            "url": "classes/PhpList-Core-Tests-Unit-Domain-Messaging-Service-Manager-BounceRuleManagerTest.html#method_testLinkRuleToBounceReusesExistingRelation"
         },                {
             "fqsen": "\\PhpList\\Core\\Tests\\Unit\\Domain\\Messaging\\Service\\Manager\\BounceRuleManagerTest\u003A\u003AsetId\u0028\u0029",
             "name": "setId",
